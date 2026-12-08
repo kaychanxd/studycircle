@@ -6036,10 +6036,14 @@
             async function pullRemoteState() {
                 if (!customBackendUrl) return;
                 try {
-                    const res = await fetch(`${customBackendUrl}/api/state`);
+                    const res = await fetch(`${customBackendUrl}/api/state`, { cache: 'no-store' });
                     if (!res.ok) return;
                     const remote = await res.json();
-                    if (!remote?.users?.Ken) return;
+                    if (!remote || typeof remote !== 'object') return;
+                    const hasAnyData = (remote.users && Object.keys(remote.users).length > 0)
+                        || (Array.isArray(remote.chat) && remote.chat.length > 0)
+                        || (Array.isArray(remote.chatGroups) && remote.chatGroups.length > 0);
+                    if (!hasAnyData) return;
 
                     const snapshot = JSON.stringify(remote);
                     if (snapshot === lastRemoteSnapshot) return;
@@ -6048,14 +6052,20 @@
                     const myKey = uiState.currentUser;
                     const myPresence = myKey && sharedData.users[myKey] ? sharedData.users[myKey].presence : null;
 
-                    USERS.forEach((k) => {
-                        sharedData.users[k] = { ...sharedData.users[k], ...remote.users[k] };
-                    });
+                    if (remote.users) {
+                        USERS.forEach((k) => {
+                            if (remote.users[k]) {
+                                sharedData.users[k] = { ...sharedData.users[k], ...remote.users[k] };
+                            }
+                        });
+                    }
                     if (myKey && myPresence && sharedData.users[myKey]) {
                         sharedData.users[myKey].presence = myPresence;
                     }
                     sharedData.chat = Array.isArray(remote.chat) ? remote.chat : [];
-                    sharedData.dismissedAlerts = remote.dismissedAlerts || {}; ensureAllUsers(sharedData);
+                    sharedData.chatGroups = Array.isArray(remote.chatGroups) ? remote.chatGroups : [];
+                    sharedData.dismissedAlerts = remote.dismissedAlerts || {};
+                    ensureAllUsers(sharedData);
                     if (remote.sharedPomodoro) sharedData.sharedPomodoro = remote.sharedPomodoro;
 
                     saveLocalAndBroadcastState();
@@ -6091,8 +6101,7 @@
 
             // Paste your Cloudflare Worker URL here (e.g. 'https://studycircle-api.yourname.workers.dev')
             const DEFAULT_BACKEND_URL = 'https://studycircle-api.louiehamada.workers.dev';
-   
-            
+
             async function initBackend() {
                 if (!loadLocal()) saveLocalAndBroadcastState();
 
