@@ -9,7 +9,7 @@
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700;800&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
     <style>
         /* ==========================================================================
-           1. TACTILE DIGITAL / DEFORMABLE UI DESIGN TOKENS & THEMES
+           1. FLAT iOS LIQUID GLASS DESIGN TOKENS & THEMES
            ========================================================================== */
         :root {
             /* Ken's Theme: Soft Lavender Cream Canvas + Fluffy Clay Cards + Royal Purple */
@@ -43,17 +43,17 @@
             --text-muted: #7c7599;
             --input-disabled: #f1eff7;
 
-            --clay-tint: rgba(109, 40, 217, 0.16);
-            --clay-inset-dark: rgba(15, 23, 42, 0.10);
-            --clay-border: 1.5px solid rgba(255, 255, 255, 0.92);
-            --tactile-lip: rgba(15, 23, 42, 0.12);
-            --spring-ease: cubic-bezier(0.34, 1.56, 0.64, 1);
+            --clay-tint: rgba(109, 40, 217, 0.10);
+            --clay-inset-dark: transparent;
+            --clay-border: 1px solid rgba(255, 255, 255, 0.72);
+            --tactile-lip: transparent;
+            --spring-ease: cubic-bezier(0.25, 0.8, 0.25, 1);
 
-            --shadow-panel: 0 18px 34px -10px var(--clay-tint), 0 5px 0 0 var(--tactile-lip), inset 0 2px 0 rgba(255, 255, 255, 0.96), inset 0 -4px 10px rgba(15, 23, 42, 0.05);
-            --shadow-card: 0 10px 20px -6px var(--clay-tint), 0 4px 0 0 var(--tactile-lip), inset 0 2px 0 rgba(255, 255, 255, 0.94), inset 0 -3px 6px rgba(15, 23, 42, 0.05);
-            --shadow-btn: 0 8px 16px -4px var(--clay-tint), 0 4px 0 0 rgba(15, 23, 42, 0.18), inset 0 2px 0 rgba(255, 255, 255, 0.65), inset 0 -3px 6px rgba(15, 23, 42, 0.10);
-            --shadow-pressed: 0 2px 4px rgba(15, 23, 42, 0.10), 0 1px 0 0 rgba(15, 23, 42, 0.14), inset 0 4px 8px rgba(15, 23, 42, 0.18);
-            --shadow-inset: inset 0 3px 8px rgba(15, 23, 42, 0.11), inset 0 -2px 0 rgba(255, 255, 255, 0.90);
+            --shadow-panel: 0 8px 32px rgba(15, 23, 42, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.88);
+            --shadow-card: 0 4px 18px rgba(15, 23, 42, 0.05), inset 0 1px 0 rgba(255, 255, 255, 0.82);
+            --shadow-btn: 0 2px 10px rgba(15, 23, 42, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.55);
+            --shadow-pressed: 0 1px 4px rgba(15, 23, 42, 0.06);
+            --shadow-inset: inset 0 0 0 1px rgba(15, 23, 42, 0.05);
 
             --border-thick: 1.5px solid rgba(255, 255, 255, 0.85);
             --border-med: 1.5px solid rgba(255, 255, 255, 0.78);
@@ -4138,19 +4138,57 @@
         }
 
         /* ==========================================================================
-           17. TACTILE DIGITAL / DEFORMABLE UI PHYSICS & MOLDED SILICONE SURFACES
+           17. FLAT iOS LIQUID GLASS SURFACES & TRANSLUCENT REFRACTION
            ========================================================================== */
         .brutal-panel,
         .kp-card,
-        .login-card {
-            border-radius: 26px;
-            border: 1.5px solid rgba(255, 255, 255, 0.92);
-            border-bottom: 3px solid rgba(15, 23, 42, 0.11);
-            box-shadow: var(--shadow-panel);
-            transition: transform 0.34s var(--spring-ease), box-shadow 0.24s ease;
+        .login-card,
+        .sidebar-shell {
+            background: rgba(255, 255, 255, 0.58) !important;
+            backdrop-filter: blur(28px) saturate(185%) !important;
+            -webkit-backdrop-filter: blur(28px) saturate(185%) !important;
+            border: 1px solid rgba(255, 255, 255, 0.74) !important;
+            border-radius: 24px;
+            box-shadow: 0 8px 32px rgba(15, 23, 42, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.88) !important;
+            transition: background 0.22s ease, border-color 0.22s ease !important;
         }
 
-        /* Molded Tactile Keycaps & Buttons with Squash-and-Stretch Deformation */
+        .brutal-panel.tinted-activity-square {
+            background: linear-gradient(155deg, rgba(255, 255, 255, 0.66) 0%, rgba(255, 255, 255, 0.44) 100%) !important;
+        }
+
+        /* Flat Translucent Glass Cards & Tiles (Zero 3D Lip or Extrusion) */
+        .login-user-card,
+        .sidebar-buddy-card,
+        .sidebar-hero-card,
+        .sidebar-tally-btn,
+        .buddies-dropdown-trigger,
+        .task-item,
+        .cal-day,
+        .species-pill,
+        .harvest-plant-card,
+        .eom-archive-card,
+        .check-pill,
+        .meta-tag,
+        .view-mode-pomo-status-box,
+        .view-mode-plants-box {
+            background: rgba(255, 255, 255, 0.56);
+            backdrop-filter: blur(18px) saturate(165%);
+            -webkit-backdrop-filter: blur(18px) saturate(165%);
+            border: 1px solid rgba(255, 255, 255, 0.72);
+            box-shadow: 0 2px 12px rgba(15, 23, 42, 0.04), inset 0 1px 0 rgba(255, 255, 255, 0.8) !important;
+            transition: background 0.2s ease, transform 0.18s ease, opacity 0.18s ease !important;
+        }
+
+        .sidebar-buddy-card.active,
+        .sidebar-hero-card.active,
+        .sidebar-tally-btn.active {
+            background: rgba(255, 255, 255, 0.82) !important;
+            border-color: var(--accent-primary) !important;
+            box-shadow: 0 4px 16px var(--clay-tint), inset 0 1px 0 rgba(255, 255, 255, 0.95) !important;
+        }
+
+        /* Flat Liquid Glass Buttons & Segmented Controls */
         .btn-primary,
         .btn-secondary,
         .btn-mint-brutal,
@@ -4164,9 +4202,11 @@
         .imsg-send-btn,
         .delete-icon-btn,
         .view-mode-badge {
-            transition: transform 0.32s var(--spring-ease), box-shadow 0.2s ease, background 0.2s ease, filter 0.2s ease !important;
-            will-change: transform;
-            box-shadow: var(--shadow-btn);
+            box-shadow: 0 2px 10px rgba(15, 23, 42, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.55) !important;
+            border: 1px solid rgba(255, 255, 255, 0.68) !important;
+            backdrop-filter: blur(16px) saturate(170%);
+            -webkit-backdrop-filter: blur(16px) saturate(170%);
+            transition: transform 0.16s ease, opacity 0.16s ease, background 0.2s ease !important;
         }
 
         .btn-primary:hover:not(:disabled),
@@ -4180,8 +4220,16 @@
         .pomo-mode-pill:hover:not(:disabled),
         .chat-target-pill:hover:not(:disabled),
         .imsg-send-btn:hover:not(:disabled),
-        .delete-icon-btn:hover:not(:disabled) {
-            transform: translateY(-2px) scaleX(1.015) scaleY(1.015);
+        .delete-icon-btn:hover:not(:disabled),
+        .login-user-card:hover,
+        .sidebar-buddy-card:hover,
+        .sidebar-hero-card:hover,
+        .sidebar-tally-btn:hover,
+        .buddies-dropdown-trigger:hover,
+        .cal-day:hover,
+        .species-pill:hover,
+        .eom-archive-card:hover {
+            transform: none;
             filter: brightness(1.03);
         }
 
@@ -4197,42 +4245,6 @@
         .chat-target-pill:active:not(:disabled),
         .imsg-send-btn:active:not(:disabled),
         .delete-icon-btn:active:not(:disabled),
-        .tactile-squish {
-            transform: translateY(3px) scaleX(1.028) scaleY(0.935) !important;
-            box-shadow: var(--shadow-pressed) !important;
-        }
-
-        /* Deformable Interactive Cards, Buddy Tiles, Calendar Cells & Plant Cards */
-        .login-user-card,
-        .sidebar-buddy-card,
-        .sidebar-hero-card,
-        .sidebar-tally-btn,
-        .buddies-dropdown-trigger,
-        .task-item,
-        .cal-day,
-        .species-pill,
-        .harvest-plant-card,
-        .eom-archive-card,
-        .check-pill.can-toggle,
-        .imsg-bubble {
-            transition: transform 0.36s var(--spring-ease), box-shadow 0.22s ease, background 0.22s ease !important;
-            will-change: transform;
-        }
-
-        .login-user-card:hover,
-        .sidebar-buddy-card:hover,
-        .sidebar-hero-card:hover,
-        .sidebar-tally-btn:hover,
-        .buddies-dropdown-trigger:hover,
-        .task-item:hover,
-        .cal-day:hover,
-        .species-pill:hover,
-        .harvest-plant-card:hover,
-        .eom-archive-card:hover,
-        .check-pill.can-toggle:hover {
-            transform: translateY(-2px) scale(1.012);
-        }
-
         .login-user-card:active,
         .sidebar-buddy-card:active,
         .sidebar-hero-card:active,
@@ -4243,38 +4255,559 @@
         .eom-archive-card:active,
         .check-pill.can-toggle:active,
         .imsg-bubble:active {
-            transform: translateY(3px) scaleX(1.022) scaleY(0.955) !important;
-            box-shadow: var(--shadow-pressed) !important;
+            transform: scale(0.98) !important;
+            opacity: 0.86;
+            box-shadow: 0 1px 4px rgba(15, 23, 42, 0.05) !important;
         }
 
-        /* Recessed Molded Silicone Wells for Inputs, Selects & Scrollable Tracks */
+        /* Flat Frosted Glass Inputs, Selects & Scroll Containers */
         .form-control,
         .imsg-input-pill {
-            background: rgba(255, 255, 255, 0.88);
-            border: 1.5px solid rgba(15, 23, 42, 0.08);
-            box-shadow: var(--shadow-inset);
-            transition: transform 0.3s var(--spring-ease), box-shadow 0.22s ease, border-color 0.2s ease, background 0.2s ease;
+            background: rgba(255, 255, 255, 0.52) !important;
+            backdrop-filter: blur(16px) saturate(160%);
+            -webkit-backdrop-filter: blur(16px) saturate(160%);
+            border: 1px solid rgba(255, 255, 255, 0.72) !important;
+            box-shadow: inset 0 0 0 1px rgba(15, 23, 42, 0.05) !important;
+            transition: background 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease !important;
         }
 
         .form-control:focus,
         .imsg-input-pill:focus-within {
-            transform: scale(1.012);
-            background: #ffffff;
-            border-color: var(--accent-primary);
-            box-shadow: inset 0 2px 5px rgba(15, 23, 42, 0.06), 0 0 0 4px var(--accent-soft), 0 6px 14px -4px var(--clay-tint);
+            transform: none !important;
+            background: rgba(255, 255, 255, 0.84) !important;
+            border-color: var(--accent-primary) !important;
+            box-shadow: 0 0 0 3px var(--accent-soft) !important;
         }
 
         .imsg-thread,
         .timetable-scroll {
-            box-shadow: var(--shadow-inset);
-            border: 1.5px solid rgba(15, 23, 42, 0.06);
+            background: rgba(255, 255, 255, 0.36) !important;
+            backdrop-filter: blur(20px) saturate(160%);
+            -webkit-backdrop-filter: blur(20px) saturate(160%);
+            border: 1px solid rgba(255, 255, 255, 0.65) !important;
+            box-shadow: none !important;
         }
 
-        /* Tactile Check-Pill Pop */
-        .check-pill input[type="checkbox"]:checked {
-            transform: scale(1.12);
-            transition: transform 0.28s var(--spring-ease);
+        /* Flat iOS Liquid Glass Chat Bubbles */
+        .imsg-bubble {
+            backdrop-filter: blur(16px) saturate(170%);
+            -webkit-backdrop-filter: blur(16px) saturate(170%);
+            box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05), inset 0 1px 0 rgba(255, 255, 255, 0.45) !important;
         }
+
+        /* ==========================================================================
+           23. CALM STUDY NEWSFEED, PHOTO ARCHIVE & LIGHTBOX (LIQUID GLASS)
+           ========================================================================== */
+        body.newsfeed-modal-open #calendarStandaloneContainer,
+        body.newsfeed-modal-open #skippedTakeoverContainer,
+        body.newsfeed-modal-open #monthlyTallyStandaloneContainer,
+        body.newsfeed-modal-open #yearlyTallyStandaloneContainer,
+        body.newsfeed-modal-open #chatEdgeIndicatorBtn,
+        body.newsfeed-modal-open #newsfeedEdgeIndicatorBtn {
+            pointer-events: none !important;
+            user-select: none;
+        }
+
+        .cal-photo-badge {
+            height: 13px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.62rem;
+            line-height: 1;
+            margin: 0;
+        }
+
+        #viewModeCalendarMount .cal-photo-badge {
+            height: 9px;
+            font-size: 0.48rem;
+        }
+
+        @media (max-width: 720px) {
+            .cal-photo-badge { height: 10px; font-size: 0.5rem; }
+        }
+
+        .photo-archive-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .photo-archive-card {
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            border-radius: var(--radius-md);
+            background: rgba(255, 255, 255, 0.72);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            box-shadow: var(--shadow-card);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.18s ease, box-shadow 0.18s ease;
+        }
+
+        .photo-archive-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 22px rgba(15, 23, 42, 0.10);
+        }
+
+        .photo-archive-card img {
+            width: 100%;
+            height: 125px;
+            object-fit: cover;
+            border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+            background: #f8fafc;
+        }
+
+        .photo-archive-meta {
+            padding: 8px 10px;
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+        }
+
+        .photo-lightbox-backdrop {
+            position: fixed;
+            inset: 0;
+            z-index: 1200;
+            background: rgba(15, 23, 42, 0.72);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 18px;
+        }
+
+        .photo-lightbox-backdrop.hidden {
+            display: none;
+        }
+
+        .photo-lightbox-card {
+            max-width: 94vw;
+            max-height: 92vh;
+            background: rgba(255, 255, 255, 0.90);
+            backdrop-filter: blur(22px);
+            -webkit-backdrop-filter: blur(22px);
+            border: 1px solid rgba(255, 255, 255, 0.92);
+            border-radius: 24px;
+            box-shadow: 0 24px 60px rgba(15, 23, 42, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .photo-lightbox-card img {
+            max-width: 88vw;
+            max-height: 74vh;
+            object-fit: contain;
+            border: 1px solid rgba(15, 23, 42, 0.08);
+            border-radius: 14px;
+            background: #0f172a;
+        }
+
+        .newsfeed-edge-indicator {
+            top: calc(50% - 82px);
+            background: rgba(255, 255, 255, 0.80);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+        }
+
+        .newsfeed-edge-indicator.has-notif {
+            animation: nfPhoneShake 1.6s ease-in-out infinite;
+        }
+
+        @keyframes nfPhoneShake {
+            0%, 75%, 100% { transform: translateY(-50%) rotate(0deg); }
+            79% { transform: translateY(-50%) rotate(-10deg); }
+            84% { transform: translateY(-50%) rotate(10deg); }
+            89% { transform: translateY(-50%) rotate(-7deg); }
+            94% { transform: translateY(-50%) rotate(6deg); }
+            97% { transform: translateY(-50%) rotate(-4deg); }
+        }
+
+        .newsfeed-edge-indicator:hover {
+            background: var(--accent-soft);
+            transform: translateY(-50%) translateX(-2px);
+        }
+
+        #newsfeedStandaloneContainer:not(.hidden) {
+            position: fixed;
+            inset: 0;
+            width: 100vw;
+            height: 100vh;
+            height: 100dvh;
+            box-sizing: border-box;
+            z-index: 950;
+            background: rgba(15, 23, 42, 0.52);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            overflow: hidden;
+            padding: 16px 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .newsfeed-tablet-frame {
+            position: relative;
+            box-sizing: border-box;
+            width: 100%;
+            max-width: 920px;
+            height: calc(100vh - 44px);
+            height: min(calc(100dvh - 44px), 640px);
+            margin: 0 auto;
+            background: linear-gradient(145deg, rgba(30, 41, 59, 0.92) 0%, rgba(15, 23, 42, 0.96) 100%);
+            border: 1.5px solid rgba(255, 255, 255, 0.25);
+            border-radius: 32px;
+            box-shadow: 0 28px 70px rgba(15, 23, 42, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+            padding: 14px 18px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            overflow: visible;
+            animation: nfSlideInCenter 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .nf-tablet-bezel-left,
+        .nf-tablet-bezel-right {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            flex-shrink: 0;
+            width: 24px;
+        }
+
+        .nf-tablet-camera {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 35% 35%, var(--accent-primary) 0%, #0f172a 70%);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+        }
+
+        .nf-tablet-sensor {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.18);
+        }
+
+        .nf-tablet-home-btn {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.24);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .nf-tablet-home-btn::after {
+            content: '';
+            width: 8px;
+            height: 8px;
+            border: 1.5px solid rgba(255, 255, 255, 0.5);
+            border-radius: 2px;
+        }
+
+        .newsfeed-shell {
+            flex: 1;
+            min-width: 0;
+            width: 100%;
+            height: 100%;
+            overflow-y: auto;
+            overflow-x: hidden;
+            overscroll-behavior: contain;
+            background: var(--bg-page);
+            background-image: var(--bg-gradient);
+            border: 1px solid rgba(255, 255, 255, 0.65);
+            border-radius: 20px;
+            padding: 14px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        @media (max-height: 620px) {
+            #newsfeedStandaloneContainer:not(.hidden) { padding: 10px 14px; }
+            .newsfeed-tablet-frame {
+                height: calc(100vh - 28px);
+                height: calc(100dvh - 28px);
+                padding: 10px 14px;
+                border-radius: 24px;
+            }
+        }
+
+        @media (max-width: 640px) {
+            #newsfeedStandaloneContainer:not(.hidden) { padding: 12px 10px; }
+            .newsfeed-tablet-frame {
+                height: calc(100vh - 32px);
+                height: min(calc(100dvh - 32px), 640px);
+                border-radius: 24px;
+                padding: 12px 10px;
+                gap: 8px;
+            }
+            .nf-tablet-bezel-left, .nf-tablet-bezel-right { width: 16px; }
+            .nf-tablet-home-btn { width: 18px; height: 18px; }
+            .nf-tablet-home-btn::after { width: 6px; height: 6px; }
+            .newsfeed-shell { border-radius: 16px; padding: 10px; }
+        }
+
+        @keyframes nfSlideInCenter {
+            from { opacity: 0; transform: translateY(24px) scale(0.97); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+
+        .newsfeed-header-card {
+            padding: 14px 18px;
+            background: rgba(255, 255, 255, 0.72);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .focus-toggle-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 7px 14px;
+            border: 1px solid rgba(255, 255, 255, 0.85);
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.82);
+            color: var(--text-main);
+            font-weight: 800;
+            font-size: 0.78rem;
+            cursor: pointer;
+            box-shadow: var(--shadow-btn);
+        }
+
+        .focus-toggle-btn.is-on {
+            background: #1e293b;
+            color: #f8fafc;
+            border-color: rgba(255, 255, 255, 0.25);
+        }
+
+        .newsfeed-presence-strip {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 10px;
+        }
+
+        .nf-presence-card {
+            padding: 10px 12px;
+            background: rgba(255, 255, 255, 0.74);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.85);
+            border-radius: 16px;
+            box-shadow: var(--shadow-card);
+        }
+
+        .nf-green-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #94a3b8;
+            display: inline-block;
+            flex-shrink: 0;
+        }
+
+        .nf-green-dot.is-online {
+            background: #16a34a;
+            box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.20);
+        }
+
+        .nf-status-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            padding: 2px 8px;
+            border-radius: 999px;
+            border: 1px solid rgba(15, 23, 42, 0.08);
+            background: var(--accent-soft);
+            font-size: 0.7rem;
+            font-weight: 700;
+            color: var(--text-main);
+        }
+
+        .nf-composer-card {
+            padding: 14px 16px;
+            background: rgba(255, 255, 255, 0.78);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .nf-tag-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            align-items: center;
+        }
+
+        .nf-tag-chip {
+            padding: 5px 11px;
+            border: 1px solid rgba(15, 23, 42, 0.10);
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.75);
+            font-family: "JetBrains Mono", monospace;
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: var(--text-main);
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+
+        .nf-tag-chip.active {
+            background: var(--accent-primary);
+            color: #ffffff;
+            border-color: transparent;
+            box-shadow: var(--shadow-btn);
+        }
+
+        .nf-feed-wrap {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .nf-feed-blurred .nf-post-card.is-buddy-post {
+            filter: blur(6px);
+            opacity: 0.5;
+            pointer-events: none;
+            user-select: none;
+        }
+
+        .nf-focus-pause-banner {
+            padding: 12px 16px;
+            background: rgba(30, 41, 59, 0.90);
+            backdrop-filter: blur(12px);
+            color: #f8fafc;
+            border: 1px solid rgba(255, 255, 255, 0.20);
+            border-radius: 16px;
+            box-shadow: var(--shadow-card);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .nf-post-card {
+            padding: 14px 16px;
+            background: rgba(255, 255, 255, 0.80);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            transition: filter 0.2s ease, opacity 0.2s ease;
+        }
+
+        .nf-post-header {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .nf-post-photo {
+            width: 100%;
+            max-height: 360px;
+            object-fit: cover;
+            border-radius: 14px;
+            border: 1px solid rgba(15, 23, 42, 0.08);
+            background: #f8fafc;
+        }
+
+        .nf-react-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 6px;
+            padding-top: 8px;
+            border-top: 1px dashed rgba(15, 23, 42, 0.12);
+        }
+
+        .nf-react-btn {
+            padding: 4px 10px;
+            border: 1px solid rgba(15, 23, 42, 0.10);
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.78);
+            font-size: 0.75rem;
+            font-weight: 700;
+            color: var(--text-main);
+            cursor: pointer;
+        }
+
+        .nf-react-btn.active {
+            background: var(--accent-soft);
+            border-color: var(--accent-primary);
+        }
+
+        .nf-react-who {
+            font-family: "JetBrains Mono", monospace;
+            font-size: 0.7rem;
+            font-weight: 700;
+            color: var(--text-secondary);
+            margin-left: auto;
+        }
+
+        .nf-comments-box {
+            background: rgba(248, 250, 252, 0.70);
+            border: 1px solid rgba(15, 23, 42, 0.08);
+            border-radius: 14px;
+            padding: 10px 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .nf-typing-line {
+            font-family: "JetBrains Mono", monospace;
+            font-size: 0.7rem;
+            font-weight: 700;
+            color: var(--accent-primary);
+            min-height: 14px;
+        }
+
+        .nf-caught-up-card {
+            padding: 16px;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.72);
+            backdrop-filter: blur(14px);
+            border: 1px solid rgba(255, 255, 255, 0.85);
+            border-radius: 18px;
+            box-shadow: var(--shadow-card);
+        }
+
+        .nf-reminder-banner {
+            padding: 8px 12px;
+            background: rgba(254, 249, 195, 0.85);
+            border: 1px solid rgba(234, 179, 8, 0.35);
+            border-radius: 12px;
+            font-size: 0.76rem;
+            font-weight: 700;
+            color: #713f12;
+        }
+
     </style>
 </head>
 <body data-theme="ken">
@@ -4441,6 +4974,48 @@
                 <!-- SKIPPED DAY ISOLATION PANEL -->
                 <div id="skippedTakeoverContainer" class="hidden"></div>
 
+                <!-- STANDALONE CALM STUDY NEWSFEED -->
+                <div id="newsfeedStandaloneContainer" class="hidden">
+                    <div class="newsfeed-tablet-frame">
+                        <div class="nf-tablet-bezel-left" aria-hidden="true">
+                            <span class="nf-tablet-sensor"></span>
+                            <span class="nf-tablet-camera"></span>
+                        </div>
+                        <div id="newsfeedPageMount" class="newsfeed-shell"></div>
+                        <div class="nf-tablet-bezel-right" aria-hidden="true">
+                            <span class="nf-tablet-home-btn"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FULL PHOTO LIGHTBOX MODAL -->
+                <div id="photoLightboxModal" class="photo-lightbox-backdrop hidden" onclick="if(event.target===this) closePhotoLightbox()">
+                    <div class="photo-lightbox-card">
+                        <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;">
+                            <div id="photoLightboxMeta" class="mono" style="font-size:0.74rem; font-weight:800; color:var(--text-secondary);"></div>
+                            <div style="display:flex; align-items:center; gap:8px;">
+                                <button type="button" id="photoLightboxDeleteBtn" class="btn-danger-brutal hidden" style="min-width:104px; height:32px; padding:0 12px; font-size:0.74rem; line-height:1;" onclick="deleteCurrentLightboxPhoto()">🗑 Delete</button>
+                                <button type="button" class="btn-secondary" style="min-width:104px; height:32px; padding:0 12px; font-size:0.74rem; line-height:1;" onclick="closePhotoLightbox()">✕ Close</button>
+                            </div>
+                        </div>
+                        <img id="photoLightboxImg" src="" alt="Full study photo" />
+                        <div id="photoLightboxDesc" style="font-size:0.86rem; font-weight:700; line-height:1.35;"></div>
+                    </div>
+                </div>
+
+                <!-- STANDALONE CALENDAR, DAILY TALLY & PHOTO ARCHIVE -->
+                <div id="calendarStandaloneContainer" class="hidden">
+                    <div class="tab-single-panel">
+                        <section class="brutal-panel card-box">
+                            <div class="section-header">
+                                <h2 id="standaloneCalTitle" class="section-title">Calendar, Study Streak &amp; Photo Archive</h2>
+                                <button type="button" class="btn-secondary" style="padding:6px 12px; font-size:0.76rem;" onclick="switchPrimarySection('workspace')">← Back to Workspace</button>
+                            </div>
+                            <div id="standaloneCalendarMount"></div>
+                        </section>
+                    </div>
+                </div>
+
                 <!-- NORMAL WORKSPACE WRAPPER -->
                 <div id="normalWorkspaceWrapper">
                     <!-- Top Workspace Header -->
@@ -4457,6 +5032,11 @@
                             </div>
 
                         <div class="top-header-actions">
+                            <button type="button" id="headerCalendarBtn" class="alerts-bell-btn" onclick="switchPrimarySection('calendar')" aria-label="Calendar" title="Calendar &amp; Photo Archive" style="padding:7px 11px; gap:6px;">
+                                <span aria-hidden="true" style="font-size:1rem; line-height:1;">📅</span>
+                                <span style="font-size:0.76rem; font-weight:800;">Calendar</span>
+                            </button>
+
                             <!-- Live Alerts Bell & Removable Notifications Popover -->
                             <div class="alerts-bell-wrap" id="alertsBellWrap">
                                 <button type="button" class="alerts-bell-btn" onclick="toggleAlertsPopover(event)" aria-label="Notifications" title="Notifications" style="padding:7px 10px;">
@@ -4714,6 +5294,12 @@
             </div>
         </div>
 
+        <!-- Middle-Right Newsfeed Edge Indicator -->
+        <button type="button" id="newsfeedEdgeIndicatorBtn" class="chat-edge-indicator newsfeed-edge-indicator" onclick="switchPrimarySection('newsfeed')" aria-label="Open Study Newsfeed" title="Open Study Newsfeed">
+            <span style="font-size:1.15rem; line-height:1;">📱</span>
+            <span id="newsfeedTabBadgeCount" class="chat-tab-count hidden">0</span>
+        </button>
+
         <!-- Middle-Right Chat Edge Indicator -->
         <button type="button" id="chatEdgeIndicatorBtn" class="chat-edge-indicator" onclick="toggleBuddyChatDrawer()" aria-label="Open Buddy Chat" title="Open Buddy Chat">
             <span style="font-size:1.15rem; line-height:1;">💬</span>
@@ -4745,7 +5331,7 @@
             <div id="buddyChatFeed" class="chat-feed" aria-live="polite"></div>
             <div class="chat-nudge-strip">
                 <button type="button" class="nudge-chip-btn share-progress" onclick="shareProgressToChat()">📊 Share Today's Progress</button>
-                <button type="button" class="nudge-chip-btn share-progress" onclick="shareMonthlyTallyToChat()">🏁 Share Monthly Tally</button>
+                <button type="button" id="chatShareMonthlyTallyBtn" class="nudge-chip-btn share-progress" onclick="shareMonthlyTallyToChat()">🏁 Share Monthly Tally</button>
                 <button type="button" class="nudge-chip-btn" onclick="sendQuickNudge('Finished my block — ready for verification!')">Ready for verification!</button>
                 <button type="button" class="nudge-chip-btn" onclick="sendQuickNudge('Can you verify my logged tasks?')">Verify my tasks?</button>
             </div>
@@ -5568,6 +6154,10 @@
                     focusMinutes: 25,
                     restMinutes: 5,
                     harvested: [],
+                    studyStatus: '📚 Studying quietly',
+                    newsfeedPosts: [],
+                    photoArchive: [],
+                    newsfeedInteractions: { reactions: {}, comments: [] },
                     presence: { online: false, sessionStartMs: null, lastSeenMs: null },
                     days: {}
                 };
@@ -5583,6 +6173,10 @@
                 if (!dataObj.dismissedAlerts) dataObj.dismissedAlerts = {};
                 USERS.forEach(u => {
                     if (!dataObj.users[u]) dataObj.users[u] = makeDefaultUser(u);
+                    if (!Array.isArray(dataObj.users[u].newsfeedPosts)) dataObj.users[u].newsfeedPosts = [];
+                    if (!Array.isArray(dataObj.users[u].photoArchive)) dataObj.users[u].photoArchive = [];
+                    if (!dataObj.users[u].newsfeedInteractions) dataObj.users[u].newsfeedInteractions = { reactions: {}, comments: [] };
+                    if (!dataObj.users[u].studyStatus) dataObj.users[u].studyStatus = '📚 Studying quietly';
                     if (!Array.isArray(dataObj.dismissedAlerts[u])) dataObj.dismissedAlerts[u] = [];
                 });
                 if (!Array.isArray(dataObj.chat)) dataObj.chat = [];
@@ -5621,6 +6215,12 @@
                 currentUser: null,
                 viewedUser: 'Ken',
                 activePage: 'workspace',
+                newsfeedOpen: false,
+                feedFocusMode: false,
+                feedDraftText: '',
+                feedDraftTag: '#General',
+                feedDraftPhoto: '',
+                feedFilterTag: 'All',
                 workspaceTab: 'overview',
                 selectedDate: initToday,
                 calYear: initY,
@@ -5690,12 +6290,12 @@
             const AVATAR_COLORS = ['#6b21a8', '#1d4ed8', '#15803d', '#ea580c', '#db2777', '#111111'];
             const AVATAR_ICONS = ['INITIAL', '🎓', '⚡', '🌿', '🚀', '🦊', '🎧', '🔥', '📚'];
             const THEME_MOTIFS = {
-                purple:    { id: 'purple',    name: 'Royal Purple',   bgPage: '#fdfbf7', subtle: '#f5f0ff', strip: '#f3e8ff', tinted: '#f1e4ff', primary: '#6b21a8', hover: '#581c87', bright: '#9333ea', soft: '#f3e8ff' },
-                cobalt:    { id: 'cobalt',    name: 'Electric Cobalt',bgPage: '#f5f9ff', subtle: '#eff6ff', strip: '#dbeafe', tinted: '#dbeafe', primary: '#1d4ed8', hover: '#1e40af', bright: '#2563eb', soft: '#dbeafe' },
-                emerald:   { id: 'emerald',   name: 'Forest Mint',    bgPage: '#f2fbf5', subtle: '#ecfdf5', strip: '#d1fae5', tinted: '#dcfce7', primary: '#15803d', hover: '#166534', bright: '#22c55e', soft: '#dcfce7' },
-                tangerine: { id: 'tangerine', name: 'Sunset Orange',  bgPage: '#fffaf5', subtle: '#fff7ed', strip: '#ffedd5', tinted: '#fed7aa', primary: '#c2410c', hover: '#9a3412', bright: '#ea580c', soft: '#ffedd5' },
-                rose:      { id: 'rose',      name: 'Berry Rose',     bgPage: '#fdf4f8', subtle: '#fdf2f8', strip: '#fce7f3', tinted: '#fbcfe8', primary: '#be185d', hover: '#9d174d', bright: '#db2777', soft: '#fce7f3' },
-                midnight:  { id: 'midnight',  name: 'Neo Monochrome', bgPage: '#f4f4f5', subtle: '#f4f4f5', strip: '#e4e4e7', tinted: '#e4e4e7', primary: '#18181b', hover: '#09090b', bright: '#3f3f46', soft: '#e4e4e7' }
+                purple:    { id: 'purple',    name: 'Royal Purple',   bgPage: '#efe7ff', bgGrad: 'radial-gradient(circle at 12% 10%, #ddd6fe 0%, transparent 48%), radial-gradient(circle at 88% 85%, #f5d0fe 0%, transparent 45%), linear-gradient(145deg, #ede9fe 0%, #f5f3ff 52%, #e9d5ff 100%)', subtle: '#f5f0ff', strip: '#f3e8ff', tinted: '#f1e4ff', primary: '#6b21a8', hover: '#581c87', bright: '#9333ea', soft: '#f3e8ff', tintRgba: 'rgba(107, 33, 168, 0.14)' },
+                cobalt:    { id: 'cobalt',    name: 'Electric Cobalt',bgPage: '#e0eeff', bgGrad: 'radial-gradient(circle at 12% 10%, #bfdbfe 0%, transparent 48%), radial-gradient(circle at 88% 85%, #bae6fd 0%, transparent 45%), linear-gradient(145deg, #dbeafe 0%, #eff6ff 52%, #e0f2fe 100%)', subtle: '#eff6ff', strip: '#dbeafe', tinted: '#dbeafe', primary: '#1d4ed8', hover: '#1e40af', bright: '#2563eb', soft: '#dbeafe', tintRgba: 'rgba(29, 78, 216, 0.14)' },
+                emerald:   { id: 'emerald',   name: 'Forest Mint',    bgPage: '#dcfce7', bgGrad: 'radial-gradient(circle at 12% 10%, #bbf7d0 0%, transparent 48%), radial-gradient(circle at 88% 85%, #a7f3d0 0%, transparent 45%), linear-gradient(145deg, #dcfce7 0%, #f0fdf4 52%, #d1fae5 100%)', subtle: '#ecfdf5', strip: '#d1fae5', tinted: '#dcfce7', primary: '#15803d', hover: '#166534', bright: '#22c55e', soft: '#dcfce7', tintRgba: 'rgba(21, 128, 61, 0.14)' },
+                tangerine: { id: 'tangerine', name: 'Sunset Orange',  bgPage: '#ffedd5', bgGrad: 'radial-gradient(circle at 12% 10%, #fed7aa 0%, transparent 48%), radial-gradient(circle at 88% 85%, #fde68a 0%, transparent 45%), linear-gradient(145deg, #ffedd5 0%, #fff7ed 52%, #fef3c7 100%)', subtle: '#fff7ed', strip: '#ffedd5', tinted: '#fed7aa', primary: '#c2410c', hover: '#9a3412', bright: '#ea580c', soft: '#ffedd5', tintRgba: 'rgba(194, 65, 12, 0.14)' },
+                rose:      { id: 'rose',      name: 'Berry Rose',     bgPage: '#fce7f3', bgGrad: 'radial-gradient(circle at 12% 10%, #fbcfe8 0%, transparent 48%), radial-gradient(circle at 88% 85%, #fecdd3 0%, transparent 45%), linear-gradient(145deg, #fce7f3 0%, #fdf2f8 52%, #ffe4e6 100%)', subtle: '#fdf2f8', strip: '#fce7f3', tinted: '#fbcfe8', primary: '#be185d', hover: '#9d174d', bright: '#db2777', soft: '#fce7f3', tintRgba: 'rgba(190, 24, 93, 0.14)' },
+                midnight:  { id: 'midnight',  name: 'Neo Monochrome', bgPage: '#e4e4e7', bgGrad: 'radial-gradient(circle at 12% 10%, #d4d4d8 0%, transparent 48%), radial-gradient(circle at 88% 85%, #cbd5e1 0%, transparent 45%), linear-gradient(145deg, #e4e4e7 0%, #f4f4f5 52%, #e2e8f0 100%)', subtle: '#f4f4f5', strip: '#e4e4e7', tinted: '#e4e4e7', primary: '#18181b', hover: '#09090b', bright: '#3f3f46', soft: '#e4e4e7', tintRgba: 'rgba(24, 24, 27, 0.14)' }
             };
             let pendingAvatarDraft = null;
             let pendingThemeDraft = 'purple';
@@ -5713,11 +6313,13 @@
                 root.setProperty('--accent-primary', hex);
                 root.setProperty('--accent-hover', hex);
                 root.setProperty('--accent-bright', hex);
-                root.setProperty('--bg-page', `${hex}0d`);
+                root.setProperty('--bg-page', `${hex}1f`);
+                root.setProperty('--bg-gradient', `radial-gradient(circle at 12% 10%, ${hex}36 0%, transparent 48%), radial-gradient(circle at 88% 85%, ${hex}24 0%, transparent 45%), linear-gradient(145deg, ${hex}22 0%, #f8fafc 52%, ${hex}1a 100%)`);
                 root.setProperty('--panel-subtle', `${hex}14`);
                 root.setProperty('--header-strip', `${hex}22`);
                 root.setProperty('--surface-tinted-card', `${hex}24`);
                 root.setProperty('--accent-soft', `${hex}20`);
+                root.setProperty('--clay-tint', `${hex}24`);
             }
 
             function applyActiveThemeMotif(userKey) {
@@ -5730,6 +6332,7 @@
                 const m = THEME_MOTIFS[motifId] || THEME_MOTIFS.purple;
                 const root = document.body.style;
                 root.setProperty('--bg-page', m.bgPage);
+                root.setProperty('--bg-gradient', m.bgGrad);
                 root.setProperty('--panel-subtle', m.subtle);
                 root.setProperty('--header-strip', m.strip);
                 root.setProperty('--surface-tinted-card', m.tinted);
@@ -5737,6 +6340,7 @@
                 root.setProperty('--accent-hover', m.hover);
                 root.setProperty('--accent-bright', m.bright);
                 root.setProperty('--accent-soft', m.soft);
+                root.setProperty('--clay-tint', m.tintRgba);
             }
 
             function getUserAvatarConfig(userKey) {
@@ -6208,6 +6812,13 @@
                     document.body.classList.remove('pomo-focus-dark');
                 }
                 if (ev.sender === uiState.currentUser) return;
+                if (ev.type === 'feed_typing') {
+                    if (ev.postId) {
+                        feedTypingState[ev.postId] = { user: ev.sender, expiresAtMs: Date.now() + 4500 };
+                        updateFeedTypingIndicator(ev.postId);
+                    }
+                    return;
+                }
                 if (Array.isArray(ev.participants) && ev.participants.length > 0 && !ev.participants.includes(uiState.currentUser)) return;
 
                 if (!Array.isArray(sharedData.chat)) sharedData.chat = [];
@@ -6670,6 +7281,126 @@
                 }
             }
 
+            /* ======================================================================
+               7B. STUDY PHOTO ARCHIVE & FULL PHOTO LIGHTBOX
+               ====================================================================== */
+            function getAllArchivedPhotos(userKey) {
+                const rec = sharedData.users[userKey] || {};
+                const archived = Array.isArray(rec.photoArchive) ? rec.photoArchive : [];
+                const seen = new Set(archived.map(p => p && p.id).filter(Boolean));
+                const merged = archived.filter(p => p && p.photoDataUrl);
+                const posts = Array.isArray(rec.newsfeedPosts) ? rec.newsfeedPosts : [];
+                posts.forEach(p => {
+                    if (p && p.photoDataUrl && !seen.has(p.id)) {
+                        seen.add(p.id);
+                        merged.push({
+                            id: p.id,
+                            photoDataUrl: p.photoDataUrl,
+                            description: p.text || 'Study Check-In',
+                            tag: p.tag || '#General',
+                            createdAtMs: p.createdAtMs || Date.now(),
+                            dateISO: p.createdAtMs ? formatISOLocal(new Date(p.createdAtMs)) : getTodayISO()
+                        });
+                    }
+                });
+                return merged.sort((a, b) => (b.createdAtMs || 0) - (a.createdAtMs || 0));
+            }
+
+            function getArchivedPhotosForDate(userKey, dateISO) {
+                return getAllArchivedPhotos(userKey).filter(p => p.dateISO === dateISO);
+            }
+
+            function getArchivedPhotosForMonth(userKey, year, monthIdx) {
+                const prefix = `${year}-${String(monthIdx + 1).padStart(2, '0')}-`;
+                return getAllArchivedPhotos(userKey).filter(p => (p.dateISO || '').startsWith(prefix));
+            }
+
+            const photoViewRegistry = {};
+            let activeLightboxItem = null;
+            let lightboxDeleteArmed = false;
+            let lightboxDeleteTimer = null;
+
+            function resetLightboxDeleteButton() {
+                lightboxDeleteArmed = false;
+                if (lightboxDeleteTimer) {
+                    clearTimeout(lightboxDeleteTimer);
+                    lightboxDeleteTimer = null;
+                }
+                const delBtn = document.getElementById('photoLightboxDeleteBtn');
+                if (delBtn) {
+                    delBtn.textContent = '🗑 Delete';
+                    delBtn.style.background = '';
+                }
+            }
+
+            function registerPhotoForLightbox(id, photoDataUrl, desc, meta, opts = null) {
+                if (!id || !photoDataUrl) return '';
+                photoViewRegistry[id] = {
+                    src: photoDataUrl,
+                    desc: desc || '',
+                    meta: meta || '',
+                    deletable: Boolean(opts && opts.deletable),
+                    photoId: opts && opts.photoId ? opts.photoId : '',
+                    dateISO: opts && opts.dateISO ? opts.dateISO : '',
+                    owner: opts && opts.owner ? opts.owner : ''
+                };
+                return id;
+            }
+
+            function openPhotoLightbox(id) {
+                const item = photoViewRegistry[id];
+                const modal = document.getElementById('photoLightboxModal');
+                if (!item || !modal) return;
+                activeLightboxItem = item;
+                resetLightboxDeleteButton();
+                document.getElementById('photoLightboxImg').src = item.src;
+                document.getElementById('photoLightboxDesc').textContent = item.desc || '';
+                document.getElementById('photoLightboxMeta').textContent = item.meta || 'Study Photo';
+                const delBtn = document.getElementById('photoLightboxDeleteBtn');
+                if (delBtn) {
+                    const canDelete = Boolean(
+                        item.deletable &&
+                        item.photoId &&
+                        item.owner &&
+                        item.owner === uiState.currentUser &&
+                        item.dateISO === getTodayISO()
+                    );
+                    delBtn.classList.toggle('hidden', !canDelete);
+                }
+                modal.classList.remove('hidden');
+            }
+
+            function closePhotoLightbox() {
+                activeLightboxItem = null;
+                resetLightboxDeleteButton();
+                const modal = document.getElementById('photoLightboxModal');
+                if (modal) modal.classList.add('hidden');
+            }
+
+            async function deleteCurrentLightboxPhoto() {
+                if (!activeLightboxItem || !activeLightboxItem.deletable) return;
+                if (!activeLightboxItem.owner || activeLightboxItem.owner !== uiState.currentUser) return;
+                if (activeLightboxItem.dateISO !== getTodayISO()) return;
+
+                if (!lightboxDeleteArmed) {
+                    lightboxDeleteArmed = true;
+                    const delBtn = document.getElementById('photoLightboxDeleteBtn');
+                    if (delBtn) {
+                        delBtn.textContent = '✓ Confirm?';
+                        delBtn.style.background = 'var(--yellow-pop)';
+                    }
+                    if (lightboxDeleteTimer) clearTimeout(lightboxDeleteTimer);
+                    lightboxDeleteTimer = setTimeout(() => {
+                        resetLightboxDeleteButton();
+                    }, 4000);
+                    return;
+                }
+
+                const { photoId, dateISO, owner } = activeLightboxItem;
+                closePhotoLightbox();
+                await deleteArchivedPhoto(photoId, dateISO, owner);
+            }
+
             function computeMonthlyTally(userKey, year, monthIdx) {
                 const prefix = `${year}-${String(monthIdx + 1).padStart(2, '0')}-`;
                 const daysObj = (sharedData.users[userKey] && sharedData.users[userKey].days) || {};
@@ -6725,10 +7456,11 @@
                     isFinal = true;
                 }
 
+                const photosList = getArchivedPhotosForMonth(userKey, year, monthIdx);
                 return {
                     completed, incomplete, total, rate, activeDays, verifiedDays, skippedDays,
                     activityHours: Math.round(activityHours * 10) / 10,
-                    pomoMinutes, totalHours, categoryHours, plantsList,
+                    pomoMinutes, totalHours, categoryHours, plantsList, photosList,
                     plantsAlive, plantsDead, monthName, statusBadge, isFinal
                 };
             }
@@ -6882,6 +7614,39 @@
                 renderAll();
             }
 
+            function getChatSeenKey() {
+                return `studysync_chat_seen_${uiState.currentUser || 'anon'}`;
+            }
+
+            function getChatSeenMs() {
+                try {
+                    const raw = window.localStorage.getItem(getChatSeenKey());
+                    if (raw === null) {
+                        const now = Date.now();
+                        window.localStorage.setItem(getChatSeenKey(), String(now));
+                        return now;
+                    }
+                    return Number(raw) || 0;
+                } catch (_) {
+                    return 0;
+                }
+            }
+
+            function markChatSeen() {
+                try { window.localStorage.setItem(getChatSeenKey(), String(Date.now())); } catch (_) {}
+            }
+
+            function getUnseenChatCount() {
+                const me = uiState.currentUser;
+                if (!me) return 0;
+                const drawer = document.getElementById('buddyChatDrawer');
+                if (drawer && drawer.classList.contains('is-open')) return 0;
+                const seenMs = getChatSeenMs();
+                return (sharedData.chat || []).filter(m =>
+                    m && m.sender && m.sender !== me && (Number(m.createdAtMs) || 0) > seenMs
+                ).length;
+            }
+
             function openBuddyChatDrawer() {
                 const drawer = document.getElementById('buddyChatDrawer');
                 const backdrop = document.getElementById('chatDrawerBackdrop');
@@ -6890,6 +7655,7 @@
                 if (backdrop) backdrop.classList.add('is-open');
                 if (edgeBtn) edgeBtn.classList.add('is-hidden');
                 uiState.unreadChat = 0;
+                markChatSeen();
                 renderBuddyChat();
                 renderAlerts();
             }
@@ -7559,6 +8325,12 @@
 
                 renderAlerts();
 
+                const nfPage = document.getElementById('newsfeedStandaloneContainer');
+                const calPage = document.getElementById('calendarStandaloneContainer');
+                const nfEdgeBtn = document.getElementById('newsfeedEdgeIndicatorBtn');
+                if (nfEdgeBtn) nfEdgeBtn.classList.toggle('is-hidden', Boolean(uiState.newsfeedOpen));
+                updateNewsfeedEdgeBadge();
+
                 const tallyPage = document.getElementById('monthlyTallyStandaloneContainer');
                 const yearTallyPage = document.getElementById('yearlyTallyStandaloneContainer');
                 const tallyBtn = document.getElementById('sidebarBtn-Tally');
@@ -7570,6 +8342,8 @@
                 const isViewingPastMonth = uiState.calYear < curY || (uiState.calYear === curY && uiState.calMonth < (curM - 1));
                 const isViewingPastYear = uiState.calYear < curY;
                 const eomUnlocked = isEndOfMonthToday();
+                const chatMonthlyBtn = document.getElementById('chatShareMonthlyTallyBtn');
+                if (chatMonthlyBtn) chatMonthlyBtn.classList.toggle('hidden', !eomUnlocked);
                 const eoyUnlocked = isEndOfYearToday();
                 if (!eomUnlocked && !isViewingPastMonth && uiState.activePage === 'tally') {
                     uiState.activePage = 'workspace';
@@ -7592,6 +8366,27 @@
                     yearTallyBtn.classList.toggle('hidden', !eoyUnlocked);
                     yearTallyBtn.classList.toggle('active', eoyUnlocked && uiState.activePage === 'yearlyTally');
                 }
+
+                document.body.classList.toggle('newsfeed-modal-open', Boolean(uiState.newsfeedOpen));
+                if (nfPage) nfPage.classList.toggle('hidden', !uiState.newsfeedOpen);
+                if (uiState.newsfeedOpen) {
+                    renderNewsfeedPage();
+                }
+
+                if (uiState.activePage === 'calendar') {
+                    stopViewModePomoTick();
+                    takeover.classList.add('hidden');
+                    normal.classList.add('hidden');
+                    tallyPage.classList.add('hidden');
+                    yearTallyPage.classList.add('hidden');
+                    if (calPage) calPage.classList.remove('hidden');
+                    const calTitleEl = document.getElementById('standaloneCalTitle');
+                    if (calTitleEl) calTitleEl.textContent = `${owner}'s Calendar, Daily Tally & Photo Archive`;
+                    renderCalendarAndTallyInto('standaloneCalendarMount');
+                    return;
+                }
+
+                if (calPage) calPage.classList.add('hidden');
 
                 if ((eoyUnlocked || isViewingPastYear) && uiState.activePage === 'yearlyTally') {
                     takeover.classList.add('hidden');
@@ -8225,6 +9020,7 @@
                 const dTotal = selTasks.length;
                 const dRate = dTotal === 0 ? 0 : Math.round((dCompleted / dTotal) * 100);
                 const dActivityHours = selTasks.reduce((sum, t) => sum + (Number(t.duration) || 0), 0);
+                const dPhotos = getArchivedPhotosForDate(owner, selISO);
                 const dPlants = getHarvestedForDate(owner, selISO);
                 const dPlantsAlive = dPlants.filter(p => p.status !== 'dead').length;
                 const dPlantsDead = dPlants.filter(p => p.status === 'dead').length;
@@ -8253,9 +9049,10 @@
                     else if (skip) slot = `<span class="cal-dot-skipped">SKIP</span>`;
                     else if (hasTasks) slot = `<span class="cal-dot-pending"></span>`;
 
+                    const hasPhotos = getArchivedPhotosForDate(owner, iso).length > 0;
                     daysHtml += `
                         <button type="button" class="cal-day ${sel ? 'selected' : ''} ${hasPendingDispute ? 'dispute-day' : ''} ${skip ? 'skipped-day' : ''} ${ver ? 'verified-day' : ''} ${isToday ? 'today-ring' : ''}" onclick="selectDateFromPicker('${iso}')">
-                            <span>${d}</span>
+                            ${hasPhotos ? '<span class="cal-photo-badge" title="Archived study photos">📷</span>' : ''}<span>${d}</span>
                             <span class="cal-status-slot">${slot}</span>
                         </button>
                     `;
@@ -8327,7 +9124,26 @@
                         <div class="eom-meta-row">
                             <span>Hours Studied: ${dTotalHours}h</span>
                             <span>Total Plants: ${dPlantsAlive + dPlantsDead}</span>
+                            <span>📷 Photos: ${dPhotos.length}</span>
                             <span>${selRec.skipped ? 'Status: Skipped' : `Activities: ${dTotal}`}</span>
+                        </div>
+
+                        <div style="margin-top:12px; padding-top:10px; border-top:1px dashed rgba(15,23,42,0.14);">
+                            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px;">
+                                <span style="font-size:0.82rem; font-weight:800; text-transform:uppercase;">📷 Daily Photo Archive — ${esc(formatShortDate(selISO))}</span>
+                                <span class="mono" style="font-size:0.7rem; font-weight:700;">${dPhotos.length} ${dPhotos.length === 1 ? 'photo' : 'photos'}</span>
+                            </div>
+                            ${dPhotos.length === 0
+                                ? `<div class="empty-state" style="padding:10px; margin-top:8px;">No study photos archived on this day.</div>`
+                                : `<div class="photo-archive-grid">${dPhotos.map(p => `
+                                    <div class="photo-archive-card">
+                                        <img style="cursor:zoom-in;" title="Click to view full photo" onclick="openPhotoLightbox('${esc(registerPhotoForLightbox(`day_${selISO}_${p.id}`, p.photoDataUrl, p.description || 'Study Check-In', `${owner} • ${formatShortDate(selISO)} • ${p.tag || '#General'}`, { deletable: isOwner && selISO === todayISO, photoId: p.id, dateISO: selISO, owner }))}')" src="${p.photoDataUrl}" alt="${esc(p.description || 'Study photo')}" />
+                                        <div class="photo-archive-meta">
+                                            <span class="mono" style="font-size:0.65rem; font-weight:800; color:var(--accent-primary);">${esc(p.tag || '#General')}</span>
+                                            <div style="font-size:0.78rem; font-weight:700; line-height:1.3;">${esc(p.description || 'Study Check-In')}</div>
+                                        </div>
+                                    </div>
+                                `).join('')}</div>`}
                         </div>
 
                         ${isOwner ? `
@@ -8553,6 +9369,33 @@
                             ${renderMultiBar('Days Skipped', t => t.skippedDays, t => `${t.skippedDays}d`, maxSkip)}
                             ${renderMultiBar('Active Study Days', t => t.activeDays, t => `${t.activeDays}d`, maxActive)}
                         </div>
+                    </section>
+
+                    <section class="brutal-panel card-box">
+                        <div class="section-header">
+                            <h3 class="section-title">📷 Monthly Photo Archive</h3>
+                            <span class="meta-tag mono">${USERS.map(u => `${u}: ${(tallies[u].photosList || []).length}`).join(' • ')}</span>
+                        </div>
+                        ${(() => {
+                            const combined = USERS.flatMap(u => (tallies[u].photosList || []).map(p => ({ ...p, owner: u })))
+                                .sort((a, b) => (b.createdAtMs || 0) - (a.createdAtMs || 0));
+                            if (combined.length === 0) {
+                                return `<div class="empty-state">No study check-in photos archived in ${esc(firstT.monthName)} yet.</div>`;
+                            }
+                            return `<div class="photo-archive-grid">${combined.map(p => `
+                                <div class="photo-archive-card">
+                                    <img style="cursor:zoom-in;" title="Click to view full photo" onclick="openPhotoLightbox('${esc(registerPhotoForLightbox(`mon_${p.owner}_${p.id}`, p.photoDataUrl, p.description || 'Study Check-In', `${p.owner} • ${formatShortDate(p.dateISO)} • ${p.tag || '#General'}`))}')" src="${p.photoDataUrl}" alt="${esc(p.description || 'Study photo')}" />
+                                    <div class="photo-archive-meta">
+                                        <div style="display:flex; justify-content:space-between; align-items:center; gap:4px;">
+                                            <strong style="font-size:0.74rem;">${esc(p.owner)}</strong>
+                                            <span class="mono" style="font-size:0.64rem; color:var(--text-muted);">${esc(formatShortDate(p.dateISO))}</span>
+                                        </div>
+                                        <span class="mono" style="font-size:0.64rem; font-weight:800; color:var(--accent-primary);">${esc(p.tag || '#General')}</span>
+                                        <div style="font-size:0.76rem; font-weight:700; line-height:1.3;">${esc(p.description || 'Study Check-In')}</div>
+                                    </div>
+                                </div>
+                            `).join('')}</div>`;
+                        })()}
                     </section>
 
                     <section class="brutal-panel card-box">
@@ -8815,6 +9658,51 @@
                             ${renderMultiBar('Active Study Days', t => t.activeDays, t => `${t.activeDays}d`, maxActive)}
                             ${renderMultiBar('Alive Plants Grown', t => t.plantsAlive, t => `${t.plantsAlive}🌿`, maxAlive, 'tally-fill-alive')}
                         </div>
+                    </section>
+
+                    <section class="brutal-panel card-box">
+                        ${(() => {
+                            let totalYearPhotos = 0;
+                            const monthBlocks = [];
+                            for (let m = 0; m < 12; m++) {
+                                const mName = new Date(y, m, 1).toLocaleDateString('en-US', { month: 'long' });
+                                const perUser = USERS.map(u => ({ u, list: getArchivedPhotosForMonth(u, y, m).map(p => ({ ...p, owner: u })) }));
+                                const combined = perUser.flatMap(x => x.list).sort((a, b) => (b.createdAtMs || 0) - (a.createdAtMs || 0));
+                                if (combined.length === 0) continue;
+                                totalYearPhotos += combined.length;
+                                monthBlocks.push(`
+                                    <div style="margin-top:14px; padding-top:12px; border-top:1px dashed rgba(15,23,42,0.14);">
+                                        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; margin-bottom:8px;">
+                                            <strong style="font-size:0.88rem; text-transform:uppercase;">📅 ${esc(mName)} ${y}</strong>
+                                            <span class="meta-tag mono">${perUser.filter(x => x.list.length > 0).map(x => `${x.u}: ${x.list.length}`).join(' • ')}</span>
+                                        </div>
+                                        <div class="photo-archive-grid">
+                                            ${combined.map(p => `
+                                                <div class="photo-archive-card">
+                                                    <img style="cursor:zoom-in;" title="Click to view full photo" onclick="openPhotoLightbox('${esc(registerPhotoForLightbox(`yr_${y}_${m}_${p.owner}_${p.id}`, p.photoDataUrl, p.description || 'Study Check-In', `${p.owner} • ${mName} ${y} • ${p.tag || '#General'}`))}')" src="${p.photoDataUrl}" alt="${esc(p.description || 'Study photo')}" />
+                                                    <div class="photo-archive-meta">
+                                                        <div style="display:flex; justify-content:space-between; align-items:center; gap:4px;">
+                                                            <strong style="font-size:0.74rem;">${esc(p.owner)}</strong>
+                                                            <span class="mono" style="font-size:0.64rem; font-weight:800; color:var(--accent-primary);">${esc(p.tag || '#General')}</span>
+                                                        </div>
+                                                        <div style="font-size:0.76rem; font-weight:700; line-height:1.3;">${esc(p.description || 'Study Check-In')}</div>
+                                                    </div>
+                                                </div>
+                                            `).join('')}
+                                        </div>
+                                    </div>
+                                `);
+                            }
+                            return `
+                                <div class="section-header">
+                                    <h3 class="section-title">📷 ${y} Annual Photo Dump (By Month)</h3>
+                                    <span class="meta-tag mono">${totalYearPhotos} ${totalYearPhotos === 1 ? 'photo' : 'photos'}</span>
+                                </div>
+                                ${monthBlocks.length === 0
+                                    ? `<div class="empty-state">No study check-in photos archived in ${y} yet.</div>`
+                                    : monthBlocks.join('')}
+                            `;
+                        })()}
                     </section>
                 `;
             }
@@ -9383,13 +10271,35 @@
                 const rt = pomoRuntime[u];
                 const sharedPomo = getSharedPomo();
 
-                // Sync local view if a shared Co-Op Pomodoro is running from either buddy
+                // Sync local view if a shared Co-Op Pomodoro or solo/rest Pomodoro is running
                 if (sharedPomo.running && sharedPomo.mode === 'both' && sharedPomo.endTimeMs) {
                     rt.mode = 'both';
                     rt.phase = sharedPomo.phase || 'study';
                     rt.secsLeft = Math.max(0, Math.ceil((sharedPomo.endTimeMs - Date.now()) / 1000));
                     if (!rt.running) {
                         startSharedCoopTick(u);
+                    }
+                } else {
+                    const ap = rec && rec.activePomodoro;
+                    if (ap && ap.running && ap.endTimeMs) {
+                        const rem = Math.max(0, Math.ceil((ap.endTimeMs - Date.now()) / 1000));
+                        if (rem > 0) {
+                            rt.mode = ap.mode || 'solo';
+                            rt.phase = ap.phase || 'study';
+                            rt.startedAtMs = ap.startedAtMs || Date.now();
+                            rt.secsLeft = rem;
+                            if (!rt.running) {
+                                startSoloOrRestTick(u);
+                            }
+                        } else if (!rt.running) {
+                            if (ap.phase === 'rest') {
+                                finishRestAndReturnToStudy(true);
+                                return;
+                            } else {
+                                completeStudySession(u);
+                                return;
+                            }
+                        }
                     }
                 }
 
@@ -9681,6 +10591,36 @@
                 renderPomodoro();
             }
 
+            function startSoloOrRestTick(u) {
+                const rt = pomoRuntime[u];
+                if (rt.timer) { clearInterval(rt.timer); rt.timer = null; }
+                rt.running = true;
+                rt.timer = setInterval(async () => {
+                    const ap = sharedData.users[u] && sharedData.users[u].activePomodoro;
+                    if (!ap || !ap.running || !ap.endTimeMs) {
+                        clearInterval(rt.timer);
+                        rt.timer = null;
+                        rt.running = false;
+                        renderPomodoro();
+                        return;
+                    }
+                    const rem = Math.max(0, Math.ceil((ap.endTimeMs - Date.now()) / 1000));
+                    rt.secsLeft = rem;
+                    if (rem > 0) {
+                        renderPomodoro();
+                    } else {
+                        clearInterval(rt.timer);
+                        rt.timer = null;
+                        rt.running = false;
+                        if (ap.phase === 'rest') {
+                            finishRestAndReturnToStudy(true);
+                        } else {
+                            await completeStudySession(u);
+                        }
+                    }
+                }, 1000);
+            }
+
             function startSharedCoopTick(u) {
                 const rt = pomoRuntime[u];
                 if (rt.timer) { clearInterval(rt.timer); rt.timer = null; }
@@ -9758,19 +10698,7 @@
                 };
                 syncUserFieldsCloud(u, { activePomodoro: rec.activePomodoro });
                 renderPresenceBadges();
-
-                rt.running = true;
-                rt.timer = setInterval(async () => {
-                    if (rt.secsLeft > 0) {
-                        rt.secsLeft--;
-                        renderPomodoro();
-                    } else {
-                        clearInterval(rt.timer);
-                        rt.timer = null;
-                        rt.running = false;
-                        await completeStudySession(u);
-                    }
-                }, 1000);
+                startSoloOrRestTick(u);
                 renderPomodoro();
             }
 
@@ -9929,16 +10857,7 @@
                 };
                 syncUserFieldsCloud(u, { activePomodoro: rec.activePomodoro });
                 renderPresenceBadges();
-
-                rt.running = true;
-                rt.timer = setInterval(() => {
-                    if (rt.secsLeft > 0) {
-                        rt.secsLeft--;
-                        renderPomodoro();
-                    } else {
-                        finishRestAndReturnToStudy(true);
-                    }
-                }, 1000);
+                startSoloOrRestTick(u);
                 renderPomodoro();
             }
 
@@ -9984,9 +10903,11 @@
                 const visibleAlerts = getVisibleAlertsForCurrentUser();
                 const tabBadge = document.getElementById('chatTabBadgeCount');
                 const headPill = document.getElementById('headerAlertsCountPill');
+                const unseenChat = getUnseenChatCount();
                 if (tabBadge) {
-                    tabBadge.textContent = uiState.unreadChat > 0 ? `+${uiState.unreadChat} NEW` : String((sharedData.chat || []).length);
-                    tabBadge.classList.toggle('has-unread', uiState.unreadChat > 0);
+                    tabBadge.textContent = unseenChat > 0 ? String(unseenChat) : '0';
+                    tabBadge.classList.toggle('hidden', unseenChat === 0);
+                    tabBadge.classList.toggle('has-unread', unseenChat > 0);
                 }
                 if (headPill) {
                     headPill.textContent = uiState.unreadChat > 0 ? `${uiState.unreadChat} NEW` : String(visibleAlerts.length);
@@ -10588,10 +11509,644 @@
                 );
             }
 
+
+            /* ======================================================================
+               15B. CALM STUDY NEWSFEED ENGINE (24H EPHEMERAL, TAGS, FOCUS GUARDRAILS)
+               ====================================================================== */
+            const FEED_PRESET_TAGS = ['#General', '#FinalsPrep', '#Clerkship', '#Reading'];
+            const FEED_REACTIONS = [
+                { key: 'like', emoji: '👍', label: 'Like' },
+                { key: 'fire', emoji: '🔥', label: 'Keep going' },
+                { key: 'coffee', emoji: '☕', label: 'Take a break' },
+                { key: 'water', emoji: '💧', label: 'Drink Water' }
+            ];
+            const FEED_CUSTOM_EMOJIS = ['🎉', '💪', '📚', '🧠', '✨', '👏', '💚', '🌟', '🍵', '🎧', '📝', '🏆', '🙌', '🫶', '🚀', '😌'];
+            let openFeedEmojiPickerPostId = null;
+            const feedTypingState = {};
+            let lastFeedTypingSentMs = 0;
+
+            function getNewsfeedSeenKey() {
+                return `studysync_nf_seen_${uiState.currentUser || 'Ken'}`;
+            }
+
+            function markNewsfeedSeen() {
+                try { window.localStorage.setItem(getNewsfeedSeenKey(), String(Date.now())); } catch (_) {}
+            }
+
+            let lastChimeNewsfeedMs = Date.now();
+
+            function isInStudyPomodoroNow() {
+                const me = uiState.currentUser;
+                if (!me) return false;
+                const rt = pomoRuntime[me];
+                const ap = getBuddyActivePomodoro(me);
+                return Boolean((rt && rt.running && rt.phase === 'study') || (ap && ap.running && ap.phase === 'study'));
+            }
+
+            function updateNewsfeedEdgeBadge() {
+                const badgeEl = document.getElementById('newsfeedTabBadgeCount');
+                const edgeBtn = document.getElementById('newsfeedEdgeIndicatorBtn');
+                if (!badgeEl) return;
+                const me = uiState.currentUser;
+                if (!me) {
+                    badgeEl.classList.add('hidden');
+                    if (edgeBtn) edgeBtn.classList.remove('has-notif');
+                    return;
+                }
+                let seenMs = 0;
+                try { seenMs = Number(window.localStorage.getItem(getNewsfeedSeenKey()) || '0') || 0; } catch (_) {}
+                const nowMs = Date.now();
+                const dayMs = 24 * 60 * 60 * 1000;
+                let unread = 0;
+                let maxUnreadPostMs = 0;
+                USERS.forEach(u => {
+                    if (u === me) return;
+                    const posts = (sharedData.users[u] && Array.isArray(sharedData.users[u].newsfeedPosts)) ? sharedData.users[u].newsfeedPosts : [];
+                    posts.forEach(p => {
+                        if (!p) return;
+                        const exp = p.expiresAtMs || (p.createdAtMs + dayMs);
+                        if (exp > nowMs && (p.createdAtMs || 0) > seenMs) {
+                            unread++;
+                            if ((p.createdAtMs || 0) > maxUnreadPostMs) maxUnreadPostMs = p.createdAtMs || 0;
+                        }
+                    });
+                    const cmts = (sharedData.users[u] && sharedData.users[u].newsfeedInteractions && Array.isArray(sharedData.users[u].newsfeedInteractions.comments))
+                        ? sharedData.users[u].newsfeedInteractions.comments
+                        : [];
+                    cmts.forEach(c => {
+                        if (c && (c.createdAtMs || 0) > seenMs && (nowMs - (c.createdAtMs || 0)) < dayMs) {
+                            unread++;
+                        }
+                    });
+                });
+
+                const inStudyPomo = isInStudyPomodoroNow();
+                if (unread > 0) {
+                    badgeEl.textContent = String(unread);
+                    badgeEl.classList.remove('hidden');
+                    badgeEl.classList.add('has-unread');
+                    if (edgeBtn) edgeBtn.classList.toggle('has-notif', !inStudyPomo && !uiState.newsfeedOpen);
+                    if (!inStudyPomo && !uiState.newsfeedOpen && maxUnreadPostMs > lastChimeNewsfeedMs) {
+                        lastChimeNewsfeedMs = maxUnreadPostMs;
+                        playNotificationChime('chat');
+                    }
+                } else {
+                    badgeEl.textContent = '0';
+                    badgeEl.classList.add('hidden');
+                    badgeEl.classList.remove('has-unread');
+                    if (edgeBtn) edgeBtn.classList.remove('has-notif');
+                }
+            }
+
+            function switchPrimarySection(section) {
+                if (section === 'newsfeed') {
+                    uiState.newsfeedOpen = true;
+                    markNewsfeedSeen();
+                    renderAll();
+                    if (customBackendUrl) pullRemoteState();
+                    return;
+                }
+                uiState.newsfeedOpen = false;
+                uiState.activePage = (section === 'calendar') ? 'calendar' : 'workspace';
+                if (uiState.activePage !== 'workspace') {
+                    document.body.classList.remove('pomo-focus-dark', 'dispute-focus-mode');
+                }
+                renderAll();
+            }
+
+            function getEffectiveStudyStatus(userKey) {
+                const ap = getBuddyActivePomodoro(userKey);
+                if (ap) {
+                    if (ap.phase === 'rest') return '☕ Taking a quick break';
+                    return `🍅 In a ${ap.focusMinutes || 25}m Pomodoro`;
+                }
+                const rec = sharedData.users[userKey] || {};
+                return rec.studyStatus || '📚 Studying quietly';
+            }
+
+            async function updateMyStudyStatus(statusText) {
+                const u = uiState.currentUser;
+                if (!u || !sharedData.users[u]) return;
+                const clean = String(statusText || '').trim().slice(0, 20) || 'Studying quietly';
+                sharedData.users[u].studyStatus = clean;
+                renderNewsfeedPage();
+                await syncUserFieldsCloud(u, { studyStatus: clean });
+            }
+
+            function toggleFeedFocusMode() {
+                uiState.feedFocusMode = !uiState.feedFocusMode;
+                renderNewsfeedPage();
+            }
+
+            function setFeedDraftText(val) {
+                uiState.feedDraftText = val || '';
+            }
+
+            function setFeedFilterTag(tag) {
+                uiState.feedFilterTag = tag || 'All';
+                renderNewsfeedPage();
+            }
+
+            function selectComposerTag(tag) {
+                uiState.feedDraftTag = tag;
+                renderNewsfeedPage();
+            }
+
+            function handleFeedPhotoUpload(evt) {
+                const file = evt.target && evt.target.files && evt.target.files[0];
+                if (!file) return;
+                const reader = new FileReader();
+                reader.onload = (e) => {
+                    const img = new Image();
+                    img.onload = () => {
+                        const maxDim = 1440;
+                        let w = img.width, h = img.height;
+                        if (w > maxDim || h > maxDim) {
+                            if (w >= h) { h = Math.round((h * maxDim) / w); w = maxDim; }
+                            else { w = Math.round((w * maxDim) / h); h = maxDim; }
+                        }
+                        const canvas = document.createElement('canvas');
+                        canvas.width = w;
+                        canvas.height = h;
+                        const ctx = canvas.getContext('2d');
+                        ctx.imageSmoothingEnabled = true;
+                        ctx.imageSmoothingQuality = 'high';
+                        ctx.drawImage(img, 0, 0, w, h);
+                        let dataUrl = canvas.toDataURL('image/jpeg', 0.88);
+                        if (dataUrl.length > 350000) {
+                            dataUrl = canvas.toDataURL('image/jpeg', 0.80);
+                        }
+                        uiState.feedDraftPhoto = dataUrl;
+                        renderNewsfeedPage();
+                    };
+                    img.src = e.target.result;
+                };
+                reader.readAsDataURL(file);
+            }
+
+            function clearFeedDraftPhoto() {
+                uiState.feedDraftPhoto = '';
+                renderNewsfeedPage();
+            }
+
+            async function publishNewsfeedPost() {
+                const u = uiState.currentUser;
+                if (!u || !sharedData.users[u]) return;
+                const inp = document.getElementById('newsfeedComposerText');
+                const customTagInp = document.getElementById('newsfeedCustomTagInput');
+                const text = (inp ? inp.value : uiState.feedDraftText || '').trim();
+                if (!text && !uiState.feedDraftPhoto) {
+                    dispatchLiveToast({ title: 'Empty Check-In', message: 'Write a quick note or attach a study photo.', sender: u, variant: 'status' });
+                    return;
+                }
+                let tag = uiState.feedDraftTag || '#General';
+                if (customTagInp && customTagInp.value.trim()) {
+                    const rawTag = customTagInp.value.trim().replace(/[^a-zA-Z0-9_#]/g, '');
+                    if (rawTag) tag = rawTag.startsWith('#') ? rawTag : `#${rawTag}`;
+                }
+
+                const nowMs = Date.now();
+                const dayMs = 24 * 60 * 60 * 1000;
+                const existing = Array.isArray(sharedData.users[u].newsfeedPosts) ? sharedData.users[u].newsfeedPosts : [];
+                const activeOwn = existing.filter(p => p && (p.expiresAtMs || (p.createdAtMs + dayMs)) > nowMs);
+
+                const postId = `nf_${nowMs}_${Math.random().toString(36).slice(2, 6)}`;
+                activeOwn.unshift({
+                    id: postId,
+                    author: u,
+                    text: text.slice(0, 400),
+                    tag,
+                    photoDataUrl: uiState.feedDraftPhoto || '',
+                    createdAtMs: nowMs,
+                    expiresAtMs: nowMs + dayMs
+                });
+
+                const syncPayload = { newsfeedPosts: activeOwn.slice(0, 15) };
+                if (uiState.feedDraftPhoto) {
+                    const arch = Array.isArray(sharedData.users[u].photoArchive) ? sharedData.users[u].photoArchive : [];
+                    arch.unshift({
+                        id: postId,
+                        photoDataUrl: uiState.feedDraftPhoto,
+                        description: (text || 'Study Check-In').slice(0, 160),
+                        tag,
+                        createdAtMs: nowMs,
+                        dateISO: getTodayISO()
+                    });
+                    sharedData.users[u].photoArchive = arch.slice(0, 120);
+                    syncPayload.photoArchive = sharedData.users[u].photoArchive;
+                }
+
+                sharedData.users[u].newsfeedPosts = syncPayload.newsfeedPosts;
+                uiState.feedDraftText = '';
+                uiState.feedDraftPhoto = '';
+                renderNewsfeedPage();
+                await syncUserFieldsCloud(u, syncPayload);
+                dispatchLiveToast({ title: '📱 Check-In Posted', message: `${u} shared a 24h update (${tag}).`, sender: u, variant: 'verify' });
+            }
+
+            async function deleteNewsfeedPost(postId) {
+                const u = uiState.currentUser;
+                if (!u || !sharedData.users[u]) return;
+                const list = Array.isArray(sharedData.users[u].newsfeedPosts) ? sharedData.users[u].newsfeedPosts : [];
+                const targetPost = list.find(p => p && p.id === postId);
+                sharedData.users[u].newsfeedPosts = list.filter(p => p && p.id !== postId);
+
+                const todayISO = getTodayISO();
+                const arch = Array.isArray(sharedData.users[u].photoArchive) ? sharedData.users[u].photoArchive : [];
+                const archEntry = arch.find(p => p && p.id === postId);
+                const postDateISO = targetPost && targetPost.createdAtMs
+                    ? formatISOLocal(new Date(targetPost.createdAtMs))
+                    : (archEntry ? archEntry.dateISO : null);
+
+                const syncPayload = { newsfeedPosts: sharedData.users[u].newsfeedPosts };
+                if (postDateISO === todayISO) {
+                    const filteredArch = arch.filter(p => p && p.id !== postId);
+                    if (filteredArch.length !== arch.length) {
+                        sharedData.users[u].photoArchive = filteredArch;
+                        syncPayload.photoArchive = filteredArch;
+                    }
+                }
+
+                renderNewsfeedPage();
+                renderAll();
+                await syncUserFieldsCloud(u, syncPayload);
+            }
+
+            async function deleteArchivedPhoto(photoId, dateISO, expectedOwner = null) {
+                const u = uiState.currentUser;
+                if (!u || !sharedData.users[u]) return;
+                if (expectedOwner && expectedOwner !== u) return;
+                if (dateISO !== getTodayISO()) return;
+
+                const arch = Array.isArray(sharedData.users[u].photoArchive) ? sharedData.users[u].photoArchive : [];
+                const filteredArch = arch.filter(p => p && p.id !== photoId);
+                sharedData.users[u].photoArchive = filteredArch;
+
+                const posts = Array.isArray(sharedData.users[u].newsfeedPosts) ? sharedData.users[u].newsfeedPosts : [];
+                let postsChanged = false;
+                const updatedPosts = [];
+                posts.forEach(p => {
+                    if (!p) return;
+                    if (p.id === photoId) {
+                        postsChanged = true;
+                        if (p.text && p.text.trim()) {
+                            updatedPosts.push({ ...p, photoDataUrl: '' });
+                        }
+                    } else {
+                        updatedPosts.push(p);
+                    }
+                });
+
+                const syncPayload = { photoArchive: filteredArch };
+                if (postsChanged) {
+                    sharedData.users[u].newsfeedPosts = updatedPosts;
+                    syncPayload.newsfeedPosts = updatedPosts;
+                }
+
+                renderAll();
+                renderNewsfeedPage();
+                await syncUserFieldsCloud(u, syncPayload);
+            }
+
+            function toggleFeedEmojiPicker(postId) {
+                openFeedEmojiPickerPostId = openFeedEmojiPickerPostId === postId ? null : postId;
+                renderNewsfeedPage();
+            }
+
+            async function toggleFeedReaction(postId, reactionKey) {
+                const u = uiState.currentUser;
+                if (!u || !sharedData.users[u]) return;
+                if (!sharedData.users[u].newsfeedInteractions) sharedData.users[u].newsfeedInteractions = { reactions: {}, comments: [] };
+                const rx = sharedData.users[u].newsfeedInteractions.reactions || {};
+                rx[postId] = rx[postId] === reactionKey ? null : reactionKey;
+                sharedData.users[u].newsfeedInteractions.reactions = rx;
+                openFeedEmojiPickerPostId = null;
+                renderNewsfeedPage();
+                await syncUserFieldsCloud(u, { newsfeedInteractions: sharedData.users[u].newsfeedInteractions });
+            }
+
+            function notifyFeedCommentTyping(postId) {
+                const u = uiState.currentUser;
+                if (!u) return;
+                const now = Date.now();
+                if (now - lastFeedTypingSentMs < 2000) return;
+                lastFeedTypingSentMs = now;
+                publishLiveEvent({
+                    id: `ftyp_${now}_${Math.random().toString(36).slice(2, 5)}`,
+                    type: 'feed_typing',
+                    sender: u,
+                    postId,
+                    createdAt: now
+                });
+            }
+
+            function updateFeedTypingIndicator(postId) {
+                const el = document.getElementById(`feedTyping-${postId}`);
+                if (!el) return;
+                const st = feedTypingState[postId];
+                if (st && st.expiresAtMs > Date.now() && st.user !== uiState.currentUser) {
+                    el.textContent = `${st.user} is typing a comment...`;
+                    setTimeout(() => {
+                        const cur = feedTypingState[postId];
+                        if (!cur || cur.expiresAtMs <= Date.now()) {
+                            const target = document.getElementById(`feedTyping-${postId}`);
+                            if (target) target.textContent = '';
+                        }
+                    }, 4600);
+                } else {
+                    el.textContent = '';
+                }
+            }
+
+            async function submitFeedComment(postId) {
+                const u = uiState.currentUser;
+                if (!u || !sharedData.users[u]) return;
+                const inp = document.getElementById(`feedCommentInput-${postId}`);
+                const text = (inp ? inp.value : '').trim();
+                if (!text) return;
+                if (!sharedData.users[u].newsfeedInteractions) sharedData.users[u].newsfeedInteractions = { reactions: {}, comments: [] };
+                if (!Array.isArray(sharedData.users[u].newsfeedInteractions.comments)) sharedData.users[u].newsfeedInteractions.comments = [];
+                sharedData.users[u].newsfeedInteractions.comments.push({
+                    id: `nfc_${Date.now()}_${Math.random().toString(36).slice(2, 5)}`,
+                    postId,
+                    author: u,
+                    text: text.slice(0, 240),
+                    createdAtMs: Date.now()
+                });
+                const cutoff = Date.now() - 24 * 60 * 60 * 1000;
+                sharedData.users[u].newsfeedInteractions.comments = sharedData.users[u].newsfeedInteractions.comments.filter(c => c && c.createdAtMs > cutoff);
+                if (inp) inp.value = '';
+                renderNewsfeedPage();
+                await syncUserFieldsCloud(u, { newsfeedInteractions: sharedData.users[u].newsfeedInteractions });
+            }
+
+            function formatFeedAge(createdAtMs, expiresAtMs) {
+                const now = Date.now();
+                const agoMins = Math.max(0, Math.floor((now - createdAtMs) / 60000));
+                const agoLabel = agoMins < 1 ? 'Just now' : (agoMins < 60 ? `${agoMins}m ago` : `${Math.floor(agoMins / 60)}h ago`);
+                const remHrs = Math.max(1, Math.ceil((expiresAtMs - now) / 3600000));
+                return `${agoLabel} • Expires in ${remHrs}h`;
+            }
+
+            function renderNewsfeedPage() {
+                const mount = document.getElementById('newsfeedPageMount');
+                if (!mount || !uiState.newsfeedOpen) return;
+
+                const activeEl = document.activeElement;
+                const activeId = activeEl && activeEl.id ? activeEl.id : '';
+                const activeVal = activeEl && typeof activeEl.value === 'string' ? activeEl.value : '';
+
+                const me = uiState.currentUser;
+                markNewsfeedSeen();
+                updateNewsfeedEdgeBadge();
+                const nowMs = Date.now();
+                const dayMs = 24 * 60 * 60 * 1000;
+
+                let allPosts = [];
+                USERS.forEach(u => {
+                    const list = (sharedData.users[u] && Array.isArray(sharedData.users[u].newsfeedPosts)) ? sharedData.users[u].newsfeedPosts : [];
+                    list.forEach(p => {
+                        if (!p) return;
+                        const exp = p.expiresAtMs || (p.createdAtMs + dayMs);
+                        if (exp > nowMs) allPosts.push({ ...p, expiresAtMs: exp });
+                    });
+                });
+                allPosts.sort((a, b) => (b.createdAtMs || 0) - (a.createdAtMs || 0));
+                allPosts = allPosts.slice(0, 20);
+
+                const filteredPosts = uiState.feedFilterTag && uiState.feedFilterTag !== 'All'
+                    ? allPosts.filter(p => (p.tag || '#General') === uiState.feedFilterTag)
+                    : allPosts;
+
+                const myPomo = me ? getBuddyActivePomodoro(me) : null;
+                const isBreakNow = Boolean(myPomo && myPomo.phase === 'rest');
+                const isFocusBlurred = Boolean(uiState.feedFocusMode && !isBreakNow);
+
+                const presenceHtml = USERS.map(u => {
+                    const pInfo = getPresenceDisplay(u);
+                    const statusText = getEffectiveStudyStatus(u);
+                    return `
+                        <div class="nf-presence-card">
+                            ${renderAvatarCircleHTML(u, `sidebar-avatar avatar-${u.toLowerCase()}`, 'width:36px; height:36px; font-size:0.9rem;')}
+                            <div style="min-width:0; flex:1;">
+                                <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
+                                    <span class="nf-green-dot ${pInfo.isOnline ? 'is-online' : ''}" title="${pInfo.isOnline ? 'Online now' : 'Offline'}"></span>
+                                    <strong style="font-size:0.86rem;">${esc(u)}</strong>
+                                    <span class="nf-status-badge">${esc(statusText)}</span>
+                                </div>
+                                <div class="mono" style="font-size:0.66rem; color:var(--text-muted); margin-top:2px;">
+                                    ${pInfo.isOnline ? 'Studying live right now' : esc(pInfo.label)}
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                }).join('');
+
+                const getPostReactionsText = (postId) => {
+                    const parts = [];
+                    USERS.forEach(u => {
+                        const rx = sharedData.users[u] && sharedData.users[u].newsfeedInteractions && sharedData.users[u].newsfeedInteractions.reactions;
+                        const key = rx && rx[postId];
+                        if (key) {
+                            const found = FEED_REACTIONS.find(r => r.key === key);
+                            if (found) parts.push(`${found.emoji} ${u}`);
+                            else if (String(key).startsWith('custom:')) parts.push(`${String(key).slice(7)} ${u}`);
+                        }
+                    });
+                    return parts.join(' • ');
+                };
+
+                const getPostComments = (postId) => {
+                    const items = [];
+                    USERS.forEach(u => {
+                        const cmts = sharedData.users[u] && sharedData.users[u].newsfeedInteractions && sharedData.users[u].newsfeedInteractions.comments;
+                        if (Array.isArray(cmts)) {
+                            cmts.forEach(c => {
+                                if (c && c.postId === postId) items.push(c);
+                            });
+                        }
+                    });
+                    return items.sort((a, b) => (a.createdAtMs || 0) - (b.createdAtMs || 0));
+                };
+
+                const postsHtml = filteredPosts.length === 0
+                    ? `<div class="brutal-panel nf-post-card"><div class="empty-state">No active 24h check-ins${uiState.feedFilterTag !== 'All' ? ` for ${esc(uiState.feedFilterTag)}` : ''} yet. Share what you're studying above!</div></div>`
+                    : filteredPosts.map(post => {
+                        const pInfo = getPresenceDisplay(post.author);
+                        const statusText = getEffectiveStudyStatus(post.author);
+                        const myRx = me && sharedData.users[me] && sharedData.users[me].newsfeedInteractions && sharedData.users[me].newsfeedInteractions.reactions
+                            ? sharedData.users[me].newsfeedInteractions.reactions[post.id]
+                            : null;
+                        const rxWho = getPostReactionsText(post.id);
+                        const comments = getPostComments(post.id);
+                        const isBuddyPost = post.author !== me;
+                        const typingEntry = feedTypingState[post.id];
+                        const typingText = (typingEntry && typingEntry.expiresAtMs > nowMs && typingEntry.user !== me)
+                            ? `${typingEntry.user} is typing a comment...`
+                            : '';
+
+                        return `
+                            <article class="brutal-panel nf-post-card ${isBuddyPost ? 'is-buddy-post' : ''}">
+                                <div class="nf-post-header">
+                                    <div style="display:flex; align-items:center; gap:10px; min-width:0;">
+                                        ${renderAvatarCircleHTML(post.author, `sidebar-avatar avatar-${post.author.toLowerCase()}`, 'width:36px; height:36px; font-size:0.9rem;')}
+                                        <div>
+                                            <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
+                                                <span class="nf-green-dot ${pInfo.isOnline ? 'is-online' : ''}"></span>
+                                                <strong style="font-size:0.92rem;">${esc(post.author)}</strong>
+                                                <span class="nf-status-badge">${esc(statusText)}</span>
+                                            </div>
+                                            <div class="mono" style="font-size:0.69rem; color:var(--text-muted); margin-top:2px;">
+                                                ${esc(formatFeedAge(post.createdAtMs, post.expiresAtMs))}
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div style="display:flex; align-items:center; gap:6px;">
+                                        <button type="button" class="nf-tag-chip" onclick="setFeedFilterTag('${esc(post.tag || '#General')}')">${esc(post.tag || '#General')}</button>
+                                        ${post.author === me ? `<button type="button" class="tt-jump-btn" style="background:var(--red-soft);" onclick="deleteNewsfeedPost('${esc(post.id)}')" title="Remove post">🗑️</button>` : ''}
+                                    </div>
+                                </div>
+
+                                ${post.text ? `<div style="font-size:0.92rem; line-height:1.45; white-space:pre-wrap;">${esc(post.text)}</div>` : ''}
+                                ${post.photoDataUrl ? (() => { const lbId = registerPhotoForLightbox(`nf_${post.id}`, post.photoDataUrl, post.text || 'Study Check-In', `${post.author} • ${post.tag || '#General'}`); return `<img class="nf-post-photo" style="cursor:zoom-in;" onclick="openPhotoLightbox('${esc(lbId)}')" src="${post.photoDataUrl}" alt="Study check-in photo" title="Click to view full photo" />`; })() : ''}
+
+                                <div class="nf-react-row">
+                                    ${FEED_REACTIONS.map(r => `
+                                        <button type="button" class="nf-react-btn ${myRx === r.key ? 'active' : ''}" onclick="toggleFeedReaction('${esc(post.id)}', '${r.key}')" title="${r.label}">
+                                            ${r.emoji} ${r.label}
+                                        </button>
+                                    `).join('')}
+                                    <button type="button" class="nf-react-btn ${myRx && String(myRx).startsWith('custom:') ? 'active' : ''}" onclick="toggleFeedEmojiPicker('${esc(post.id)}')" title="Custom emoji reaction">
+                                        ${myRx && String(myRx).startsWith('custom:') ? `${esc(String(myRx).slice(7))} Custom` : '😊 +'}
+                                    </button>
+                                    ${rxWho ? `<span class="nf-react-who">${esc(rxWho)}</span>` : ''}
+                                </div>
+                                ${openFeedEmojiPickerPostId === post.id ? `
+                                    <div style="display:flex; flex-wrap:wrap; gap:6px; padding:8px 10px; background:rgba(254,252,232,0.85); border:1px solid rgba(15,23,42,0.1); border-radius:14px; align-items:center;">
+                                        ${FEED_CUSTOM_EMOJIS.map(em => `
+                                            <button type="button" class="nf-react-btn ${myRx === 'custom:' + em ? 'active' : ''}" style="padding:4px 8px; font-size:0.95rem;" onclick="toggleFeedReaction('${esc(post.id)}', 'custom:${em}')">${em}</button>
+                                        `).join('')}
+                                    </div>
+                                ` : ''}
+
+                                <div class="nf-comments-box">
+                                    ${comments.map(c => `
+                                        <div style="font-size:0.82rem; line-height:1.35;">
+                                            <strong>${esc(c.author)}:</strong> ${esc(c.text)}
+                                        </div>
+                                    `).join('')}
+                                    <div id="feedTyping-${esc(post.id)}" class="nf-typing-line">${esc(typingText)}</div>
+                                    <div style="display:flex; gap:6px;">
+                                        <input type="text" id="feedCommentInput-${esc(post.id)}" class="form-control" style="flex:1; padding:6px 10px; font-size:0.8rem;" placeholder="Write an encouraging comment..." oninput="notifyFeedCommentTyping('${esc(post.id)}')" onkeydown="if(event.key==='Enter'){event.preventDefault();submitFeedComment('${esc(post.id)}');}" />
+                                        <button type="button" class="btn-secondary" style="padding:6px 12px; font-size:0.76rem;" onclick="submitFeedComment('${esc(post.id)}')">Send</button>
+                                    </div>
+                                </div>
+                            </article>
+                        `;
+                    }).join('');
+
+                const ownerTitleName = me || 'Study';
+                const myCustomStatus = (me && sharedData.users[me] && sharedData.users[me].studyStatus) ? sharedData.users[me].studyStatus : '';
+                mount.innerHTML = `
+                    <section class="brutal-panel newsfeed-header-card">
+                        <h1 style="font-size:1.2rem; font-weight:800; text-transform:uppercase;">📱 ${esc(ownerTitleName)}'s Study Feed</h1>
+                        <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+                            <button type="button" id="feedFocusModeToggle" class="focus-toggle-btn ${uiState.feedFocusMode ? 'is-on' : ''}" onclick="toggleFeedFocusMode()">
+                                <span>${uiState.feedFocusMode ? '🧘 Focus Mode: ON' : '🧘 Focus Mode: OFF'}</span>
+                            </button>
+                            <button type="button" class="btn-secondary" style="padding:7px 12px; font-size:0.78rem;" onclick="switchPrimarySection('workspace')">✕ Close</button>
+                        </div>
+                    </section>
+
+                    <div class="nf-reminder-banner">
+                        ⏳ Reminder: Posts last up to 24 hours, but uploaded photos are automatically archived in your Calendar.
+                    </div>
+
+                    <div class="newsfeed-presence-strip">${presenceHtml}</div>
+
+                    <section class="brutal-panel nf-composer-card">
+                        <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px;">
+                            <strong style="font-size:0.86rem; text-transform:uppercase;">✍️ Share an Update</strong>
+                            <div style="display:flex; gap:6px; align-items:center; flex-wrap:wrap;">
+                                <span class="mono" style="font-size:0.7rem; font-weight:700;">My Status:</span>
+                                <input type="text" id="feedCustomStatusInput" class="form-control" maxlength="20" style="width:170px; padding:4px 8px; font-size:0.74rem;" placeholder="Custom (max 20 chars)" value="${esc(myCustomStatus)}" onkeydown="if(event.key==='Enter'){event.preventDefault();updateMyStudyStatus(this.value);}" />
+                                <button type="button" class="btn-secondary" style="padding:4px 10px; font-size:0.72rem;" onclick="updateMyStudyStatus(document.getElementById('feedCustomStatusInput').value)">Set</button>
+                            </div>
+                        </div>
+
+                        <textarea id="newsfeedComposerText" class="form-control" rows="2" placeholder="What are you studying right now? (auto-expires in 24 hours)" oninput="setFeedDraftText(this.value)">${esc(uiState.feedDraftText || '')}</textarea>
+
+                        ${uiState.feedDraftPhoto ? `
+                            <div style="position:relative; display:inline-block; max-width:240px;">
+                                <img src="${uiState.feedDraftPhoto}" alt="Check-in preview" style="width:100%; border-radius:12px; border:1px solid rgba(15,23,42,0.12);" />
+                                <button type="button" class="btn-danger-brutal" style="position:absolute; top:6px; right:6px; padding:3px 8px; font-size:0.7rem;" onclick="clearFeedDraftPhoto()">✕</button>
+                            </div>
+                        ` : ''}
+
+                        <div class="nf-tag-bar">
+                            ${FEED_PRESET_TAGS.map(t => `
+                                <button type="button" class="nf-tag-chip ${uiState.feedDraftTag === t ? 'active' : ''}" onclick="selectComposerTag('${t}')">${t}</button>
+                            `).join('')}
+                            <input type="text" id="newsfeedCustomTagInput" class="form-control" style="width:115px; padding:4px 8px; font-size:0.74rem;" placeholder="#CustomTag" />
+                        </div>
+
+                        <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px;">
+                            <label class="btn-secondary" style="cursor:pointer; display:inline-flex; align-items:center; gap:6px; font-size:0.78rem;">
+                                📷 Upload Photo
+                                <input type="file" accept="image/*" style="display:none;" onchange="handleFeedPhotoUpload(event)" />
+                            </label>
+                            <button type="button" class="btn-mint-brutal" style="padding:8px 16px; font-size:0.82rem;" onclick="publishNewsfeedPost()">Post Check-In</button>
+                        </div>
+                    </section>
+
+                    ${uiState.feedFilterTag && uiState.feedFilterTag !== 'All' ? `
+                        <div style="display:flex; align-items:center; justify-content:space-between; padding:6px 12px; background:rgba(255,255,255,0.75); border-radius:12px;">
+                            <span class="mono" style="font-size:0.74rem; font-weight:700;">Filtering by: ${esc(uiState.feedFilterTag)}</span>
+                            <button type="button" class="btn-secondary" style="padding:4px 10px; font-size:0.72rem;" onclick="setFeedFilterTag('All')">Show All</button>
+                        </div>
+                    ` : ''}
+
+                    ${uiState.feedFocusMode ? `
+                        <div class="nf-focus-pause-banner">
+                            <div>
+                                <strong>${isBreakNow ? '☕ Scheduled Break — Updates Released' : '🧘 Focus Mode Active'}</strong>
+                                <div class="mono" style="font-size:0.72rem; opacity:0.9; margin-top:2px;">
+                                    ${isBreakNow ? 'Enjoy your break! Buddy check-ins are visible until you resume studying.' : 'Incoming buddy check-ins are paused & blurred until your break or Focus Mode is turned off.'}
+                                </div>
+                            </div>
+                            ${!isBreakNow ? `<button type="button" class="btn-secondary" style="padding:5px 10px; font-size:0.74rem;" onclick="toggleFeedFocusMode()">Pause Off</button>` : ''}
+                        </div>
+                    ` : ''}
+
+                    <div class="nf-feed-wrap ${isFocusBlurred ? 'nf-feed-blurred' : ''}">
+                        ${postsHtml}
+                    </div>
+
+                    <div class="nf-caught-up-card">
+                        <div style="font-weight:800; font-size:0.95rem;">✨ You're all caught up — get back to studying!</div>
+                        <div class="mono" style="font-size:0.72rem; color:var(--text-muted); margin-top:4px;">
+                            Feed is capped to recent 24h check-ins with no infinite scroll.
+                        </div>
+                        <button type="button" class="btn-secondary" style="margin-top:10px; font-size:0.78rem;" onclick="switchPrimarySection('workspace')">Back to Accountability Workspace</button>
+                    </div>
+                `;
+
+                if (activeId) {
+                    const restored = document.getElementById(activeId);
+                    if (restored && typeof restored.focus === 'function') {
+                        if (typeof restored.value === 'string' && activeId.startsWith('feedCommentInput-')) {
+                            restored.value = activeVal;
+                        }
+                        restored.focus();
+                    }
+                }
+            }
+
             /* ======================================================================
                16. INIT, PRESENCE LIFECYCLE & GLOBAL EXPORTS
                ====================================================================== */
             Object.assign(window, {
+                switchPrimarySection, openPhotoLightbox, closePhotoLightbox, deleteCurrentLightboxPhoto, updateMyStudyStatus, toggleFeedFocusMode, setFeedDraftText, setFeedFilterTag, selectComposerTag, handleFeedPhotoUpload, clearFeedDraftPhoto, publishNewsfeedPost, deleteNewsfeedPost, deleteArchivedPhoto, toggleFeedReaction, toggleFeedEmojiPicker, notifyFeedCommentTyping, submitFeedComment,
                 selectLoginProfile, confirmLogin, logoutUser, openMyOwnPageFromHero, switchViewedUser, toggleBuddiesDropdown,
                 toggleSidebarDrawer, openSidebarDrawer, closeSidebarDrawer,
                 openAvatarModal, closeAvatarModal, selectAvatarIcon, selectAvatarColor, selectThemeMotif, selectCustomThemeColor,
