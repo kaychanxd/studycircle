@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>StudySync — Accountability Buddy Class Tracker</title>
+    <title>GirlsTrack™ — Accountability Buddy Class Tracker</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700;800&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
@@ -1444,6 +1444,7 @@
             gap: 12px;
             flex-wrap: wrap;
             position: relative;
+            z-index: 120;
             overflow: visible;
         }
 
@@ -3938,7 +3939,7 @@
         }
 
         /* 5-Person Claymorphic Identity Tokens & Multi-Card Layouts */
-        .login-modal { max-width: 680px !important; }
+        .login-modal { max-width: 800px !important; }
         .profile-grid {
             display: flex;
             flex-wrap: wrap;
@@ -3968,35 +3969,48 @@
             transform: scale(0.92) !important;
             opacity: 0.52 !important;
         }
-        .profile-card-btn.selected-ken { background: linear-gradient(155deg, #faf5ff 0%, #ede9fe 100%) !important; }
-        .profile-card-btn.selected-telle { background: linear-gradient(155deg, #f0f9ff 0%, #dbeafe 100%) !important; }
-        .profile-card-btn.selected-tala { background: linear-gradient(155deg, #ecfdf5 0%, #d1fae5 100%) !important; }
-        .profile-card-btn.selected-xy { background: linear-gradient(155deg, #fff7ed 0%, #ffedd5 100%) !important; }
-        .profile-card-btn.selected-kyobs { background: linear-gradient(155deg, #fdf2f8 0%, #fce7f3 100%) !important; }
+        .profile-card-btn.selected-ken   { background: linear-gradient(155deg, #faf5ff 0%, #ede9fe 100%) !important; }
+        .profile-card-btn.selected-telle { background: linear-gradient(155deg, #ecfdf5 0%, #d1fae5 100%) !important; }
+        .profile-card-btn.selected-tala  { background: linear-gradient(155deg, #fdf2f8 0%, #fce7f3 100%) !important; }
+        .profile-card-btn.selected-xy    { background: linear-gradient(155deg, #fcf8f2 0%, #f3e8d6 100%) !important; }
+        .profile-card-btn.selected-kyobs { background: linear-gradient(155deg, #f8fafc 0%, #e2e8f0 100%) !important; }
+        .profile-card-btn.selected-jp    { background: linear-gradient(155deg, #f0f9ff 0%, #dbeafe 100%) !important; }
 
-        .avatar-ken { background: linear-gradient(145deg, #9333ea 0%, #6b21a8 100%); }
-        .avatar-telle { background: linear-gradient(145deg, #3b82f6 0%, #1d4ed8 100%); }
-        .avatar-tala { background: linear-gradient(145deg, #22c55e 0%, #15803d 100%); }
-        .avatar-xy { background: linear-gradient(145deg, #fb923c 0%, #c2410c 100%); }
-        .avatar-kyobs { background: linear-gradient(145deg, #f472b6 0%, #be185d 100%); }
+        /* Login page card tints so each person's color is visible right away */
+        #loginCard-Ken   { background: linear-gradient(160deg, #ffffff 0%, #f3e8ff 100%); }
+        #loginCard-Telle { background: linear-gradient(160deg, #ffffff 0%, #dcfce7 100%); }
+        #loginCard-Tala  { background: linear-gradient(160deg, #ffffff 0%, #fce7f3 100%); }
+        #loginCard-Xy    { background: linear-gradient(160deg, #ffffff 0%, #f5ebd8 100%); }
+        #loginCard-Kyobs { background: linear-gradient(160deg, #ffffff 0%, #e2e8f0 100%); }
+        #loginCard-JP    { background: linear-gradient(160deg, #ffffff 0%, #dbeafe 100%); }
 
-        .completion-dot.ken { background: #7c3aed; }
-        .completion-dot.telle { background: #2563eb; }
-        .completion-dot.tala { background: #15803d; }
-        .completion-dot.xy { background: #ea580c; }
-        .completion-dot.kyobs { background: #db2777; }
+        .avatar-ken   { background: linear-gradient(145deg, #9333ea 0%, #6b21a8 100%); }
+        .avatar-telle { background: linear-gradient(145deg, #22c55e 0%, #15803d 100%); }
+        .avatar-tala  { background: linear-gradient(145deg, #f472b6 0%, #be185d 100%); }
+        .avatar-xy    { background: linear-gradient(145deg, #d6b88d 0%, #a6895b 100%); }
+        .avatar-kyobs { background: linear-gradient(145deg, #94a3b8 0%, #475569 100%); }
+        .avatar-jp    { background: linear-gradient(145deg, #3b82f6 0%, #1d4ed8 100%); }
 
-        .completion-bar-fill.ken { background: linear-gradient(90deg, #a855f7, #7c3aed); }
-        .completion-bar-fill.telle { background: linear-gradient(90deg, #60a5fa, #2563eb); }
-        .completion-bar-fill.tala { background: linear-gradient(90deg, #4ade80, #15803d); }
-        .completion-bar-fill.xy { background: linear-gradient(90deg, #fdba74, #ea580c); }
-        .completion-bar-fill.kyobs { background: linear-gradient(90deg, #f472b6, #db2777); }
+        .completion-dot.ken   { background: #7c3aed; }
+        .completion-dot.telle { background: #15803d; }
+        .completion-dot.tala  { background: #db2777; }
+        .completion-dot.xy    { background: #b89b6a; }
+        .completion-dot.kyobs { background: #64748b; }
+        .completion-dot.jp    { background: #2563eb; }
+
+        .completion-bar-fill.ken   { background: linear-gradient(90deg, #a855f7, #7c3aed); }
+        .completion-bar-fill.telle { background: linear-gradient(90deg, #4ade80, #15803d); }
+        .completion-bar-fill.tala  { background: linear-gradient(90deg, #f472b6, #db2777); }
+        .completion-bar-fill.xy    { background: linear-gradient(90deg, #dfc59c, #b89b6a); }
+        .completion-bar-fill.kyobs { background: linear-gradient(90deg, #94a3b8, #475569); }
+        .completion-bar-fill.jp    { background: linear-gradient(90deg, #60a5fa, #2563eb); }
 
         #sidebarBtn-Ken:not(.active), .sidebar-completion-card.is-ken { background: linear-gradient(155deg, #ffffff 0%, #f5f0ff 100%); }
-        #sidebarBtn-Telle:not(.active), .sidebar-completion-card.is-telle, #sidebarSkipBox-Telle:not(.has-skips) { background: linear-gradient(155deg, #ffffff 0%, #eff6ff 100%); }
-        #sidebarBtn-Tala:not(.active), .sidebar-completion-card.is-tala, #sidebarSkipBox-Tala:not(.has-skips) { background: linear-gradient(155deg, #ffffff 0%, #ecfdf5 100%); }
-        #sidebarBtn-Xy:not(.active), .sidebar-completion-card.is-xy, #sidebarSkipBox-Xy:not(.has-skips) { background: linear-gradient(155deg, #ffffff 0%, #fff7ed 100%); }
-        #sidebarBtn-Kyobs:not(.active), .sidebar-completion-card.is-kyobs, #sidebarSkipBox-Kyobs:not(.has-skips) { background: linear-gradient(155deg, #ffffff 0%, #fdf2f8 100%); }
+        #sidebarBtn-Telle:not(.active), .sidebar-completion-card.is-telle, #sidebarSkipBox-Telle:not(.has-skips) { background: linear-gradient(155deg, #ffffff 0%, #ecfdf5 100%); }
+        #sidebarBtn-Tala:not(.active), .sidebar-completion-card.is-tala, #sidebarSkipBox-Tala:not(.has-skips) { background: linear-gradient(155deg, #ffffff 0%, #fdf2f8 100%); }
+        #sidebarBtn-Xy:not(.active), .sidebar-completion-card.is-xy, #sidebarSkipBox-Xy:not(.has-skips) { background: linear-gradient(155deg, #ffffff 0%, #f7efe2 100%); }
+        #sidebarBtn-Kyobs:not(.active), .sidebar-completion-card.is-kyobs, #sidebarSkipBox-Kyobs:not(.has-skips) { background: linear-gradient(155deg, #ffffff 0%, #eef2f6 100%); }
+        #sidebarBtn-JP:not(.active), .sidebar-completion-card.is-jp, #sidebarSkipBox-JP:not(.has-skips) { background: linear-gradient(155deg, #ffffff 0%, #eff6ff 100%); }
 
         .skipped-dual-grid {
             display: grid;
@@ -4004,34 +4018,83 @@
             gap: 8px;
         }
 
+        .chat-msg-row.own.sender-ken   .chat-bubble { background: linear-gradient(145deg, #9333ea 0%, #7c3aed 100%); color: #ffffff; border-color: rgba(255,255,255,0.35); }
+        .chat-msg-row.own.sender-telle .chat-bubble { background: linear-gradient(145deg, #22c55e 0%, #15803d 100%); color: #ffffff; border-color: rgba(255,255,255,0.35); }
+        .chat-msg-row.own.sender-tala  .chat-bubble { background: linear-gradient(145deg, #f472b6 0%, #be185d 100%); color: #ffffff; border-color: rgba(255,255,255,0.35); }
+        .chat-msg-row.own.sender-xy    .chat-bubble { background: linear-gradient(145deg, #cba977 0%, #9f7e4d 100%); color: #ffffff; border-color: rgba(255,255,255,0.35); }
+        .chat-msg-row.own.sender-kyobs .chat-bubble { background: linear-gradient(145deg, #64748b 0%, #475569 100%); color: #ffffff; border-color: rgba(255,255,255,0.35); }
+        .chat-msg-row.own.sender-jp    .chat-bubble { background: linear-gradient(145deg, #3b82f6 0%, #2563eb 100%); color: #ffffff; border-color: rgba(255,255,255,0.35); }
 
-
-        .chat-msg-row.own.sender-ken .chat-bubble { background: linear-gradient(145deg, #9333ea 0%, #7c3aed 100%); color: #ffffff; border-color: rgba(255,255,255,0.35); }
-        .chat-msg-row.own.sender-telle .chat-bubble { background: linear-gradient(145deg, #3b82f6 0%, #2563eb 100%); color: #ffffff; border-color: rgba(255,255,255,0.35); }
-        .chat-msg-row.own.sender-tala .chat-bubble { background: linear-gradient(145deg, #22c55e 0%, #15803d 100%); color: #ffffff; border-color: rgba(255,255,255,0.35); }
-        .chat-msg-row.own.sender-xy .chat-bubble { background: linear-gradient(145deg, #fb923c 0%, #c2410c 100%); color: #ffffff; border-color: rgba(255,255,255,0.35); }
-        .chat-msg-row.own.sender-kyobs .chat-bubble { background: linear-gradient(145deg, #f472b6 0%, #be185d 100%); color: #ffffff; border-color: rgba(255,255,255,0.35); }
-
-        .chat-msg-row.buddy.sender-ken .chat-bubble { background: linear-gradient(145deg, #ffffff 0%, #f3e8ff 100%); color: var(--text-main); }
-        .chat-msg-row.buddy.sender-telle .chat-bubble { background: linear-gradient(145deg, #ffffff 0%, #dbeafe 100%); color: var(--text-main); }
-        .chat-msg-row.buddy.sender-tala .chat-bubble { background: linear-gradient(145deg, #ffffff 0%, #d1fae5 100%); color: var(--text-main); }
-        .chat-msg-row.buddy.sender-xy .chat-bubble { background: linear-gradient(145deg, #ffffff 0%, #ffedd5 100%); color: var(--text-main); }
-        .chat-msg-row.buddy.sender-kyobs .chat-bubble { background: linear-gradient(145deg, #ffffff 0%, #fce7f3 100%); color: var(--text-main); }
+        .chat-msg-row.buddy.sender-ken   .chat-bubble { background: linear-gradient(145deg, #ffffff 0%, #f3e8ff 100%); color: var(--text-main); }
+        .chat-msg-row.buddy.sender-telle .chat-bubble { background: linear-gradient(145deg, #ffffff 0%, #d1fae5 100%); color: var(--text-main); }
+        .chat-msg-row.buddy.sender-tala  .chat-bubble { background: linear-gradient(145deg, #ffffff 0%, #fce7f3 100%); color: var(--text-main); }
+        .chat-msg-row.buddy.sender-xy    .chat-bubble { background: linear-gradient(145deg, #ffffff 0%, #f5ebd8 100%); color: var(--text-main); }
+        .chat-msg-row.buddy.sender-kyobs .chat-bubble { background: linear-gradient(145deg, #ffffff 0%, #e2e8f0 100%); color: var(--text-main); }
+        .chat-msg-row.buddy.sender-jp    .chat-bubble { background: linear-gradient(145deg, #ffffff 0%, #dbeafe 100%); color: var(--text-main); }
 
         .tally-versus-grid, .tally-cal-compare-grid {
             grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
         }
-        .tally-buddy-card.ken, .tally-mini-cal-box.ken { background: linear-gradient(155deg, #ffffff 0%, #f5f0ff 100%); }
-        .tally-buddy-card.telle, .tally-mini-cal-box.telle { background: linear-gradient(155deg, #ffffff 0%, #eff6ff 100%); }
-        .tally-buddy-card.tala, .tally-mini-cal-box.tala { background: linear-gradient(155deg, #ffffff 0%, #ecfdf5 100%); }
-        .tally-buddy-card.xy, .tally-mini-cal-box.xy { background: linear-gradient(155deg, #ffffff 0%, #fff7ed 100%); }
-        .tally-buddy-card.kyobs, .tally-mini-cal-box.kyobs { background: linear-gradient(155deg, #ffffff 0%, #fdf2f8 100%); }
+        .tally-buddy-card.ken,   .tally-mini-cal-box.ken   { background: linear-gradient(155deg, #ffffff 0%, #f5f0ff 100%); }
+        .tally-buddy-card.telle, .tally-mini-cal-box.telle { background: linear-gradient(155deg, #ffffff 0%, #ecfdf5 100%); }
+        .tally-buddy-card.tala,  .tally-mini-cal-box.tala  { background: linear-gradient(155deg, #ffffff 0%, #fdf2f8 100%); }
+        .tally-buddy-card.xy,    .tally-mini-cal-box.xy    { background: linear-gradient(155deg, #ffffff 0%, #f7efe2 100%); }
+        .tally-buddy-card.kyobs, .tally-mini-cal-box.kyobs { background: linear-gradient(155deg, #ffffff 0%, #eef2f6 100%); }
+        .tally-buddy-card.jp,    .tally-mini-cal-box.jp    { background: linear-gradient(155deg, #ffffff 0%, #eff6ff 100%); }
 
-        .tally-fill-ken { background: linear-gradient(90deg, #a855f7, #7e22ce); height: 100%; border-radius: var(--radius-pill); transition: width 0.35s ease; }
-        .tally-fill-telle { background: linear-gradient(90deg, #60a5fa, #1d4ed8); height: 100%; border-radius: var(--radius-pill); transition: width 0.35s ease; }
-        .tally-fill-tala { background: linear-gradient(90deg, #4ade80, #15803d); height: 100%; border-radius: var(--radius-pill); transition: width 0.35s ease; }
-        .tally-fill-xy { background: linear-gradient(90deg, #fdba74, #c2410c); height: 100%; border-radius: var(--radius-pill); transition: width 0.35s ease; }
-        .tally-fill-kyobs { background: linear-gradient(90deg, #f472b6, #be185d); height: 100%; border-radius: var(--radius-pill); transition: width 0.35s ease; }
+        .tally-fill-ken   { background: linear-gradient(90deg, #a855f7, #7e22ce); height: 100%; border-radius: var(--radius-pill); transition: width 0.35s ease; }
+        .tally-fill-telle { background: linear-gradient(90deg, #4ade80, #15803d); height: 100%; border-radius: var(--radius-pill); transition: width 0.35s ease; }
+        .tally-fill-tala  { background: linear-gradient(90deg, #f472b6, #be185d); height: 100%; border-radius: var(--radius-pill); transition: width 0.35s ease; }
+        .tally-fill-xy    { background: linear-gradient(90deg, #dfc59c, #a6895b); height: 100%; border-radius: var(--radius-pill); transition: width 0.35s ease; }
+        .tally-fill-kyobs { background: linear-gradient(90deg, #94a3b8, #475569); height: 100%; border-radius: var(--radius-pill); transition: width 0.35s ease; }
+        .tally-fill-jp    { background: linear-gradient(90deg, #60a5fa, #1d4ed8); height: 100%; border-radius: var(--radius-pill); transition: width 0.35s ease; }
+
+        .login-pass-wrap {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-bottom: 12px;
+        }
+        .login-pass-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .login-pass-error {
+            font-size: 0.78rem;
+            font-weight: 800;
+            color: #be123c;
+            background: rgba(255, 241, 242, 0.9);
+            border: 1px solid rgba(244, 63, 94, 0.35);
+            border-radius: 10px;
+            padding: 6px 10px;
+        }
+        .login-forgot-row {
+            display: flex;
+            justify-content: flex-end;
+            margin-top: 2px;
+        }
+        .login-forgot-btn {
+            background: none;
+            border: none;
+            padding: 2px 4px;
+            font-size: 0.76rem;
+            font-weight: 800;
+            color: var(--accent-primary);
+            cursor: pointer;
+            text-decoration: underline;
+        }
+        .login-forgot-msg {
+            font-size: 0.78rem;
+            font-weight: 800;
+            color: #78350f;
+            background: rgba(254, 249, 195, 0.92);
+            border: 1px solid rgba(234, 179, 8, 0.45);
+            border-radius: 12px;
+            padding: 8px 12px;
+            margin-top: 4px;
+            text-align: center;
+        }
 
         .tally-track-line {
             grid-template-columns: 56px minmax(0, 1fr) 64px;
@@ -4285,6 +4348,8 @@
             backdrop-filter: blur(20px) saturate(160%);
             -webkit-backdrop-filter: blur(20px) saturate(160%);
             border: 1px solid rgba(255, 255, 255, 0.65) !important;
+            border-radius: 18px !important;
+            padding: 10px !important;
             box-shadow: none !important;
         }
 
@@ -4808,17 +4873,687 @@
             color: #713f12;
         }
 
+
+
+        /* MacBook-style Traffic Light Window Controls for Buddy Chat */
+        .mac-traffic-lights {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 4px 2px;
+            flex-shrink: 0;
+        }
+        .mac-tl-btn {
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            border: 1px solid rgba(0, 0, 0, 0.16);
+            padding: 0;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 10px;
+            font-weight: 900;
+            line-height: 1;
+            color: transparent;
+            cursor: pointer;
+            transition: transform 0.12s ease, filter 0.15s ease, color 0.12s ease;
+            box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.45);
+        }
+        .mac-tl-btn:hover,
+        .mac-traffic-lights:hover .mac-tl-btn,
+        .mac-tl-btn:focus-visible {
+            color: rgba(15, 23, 42, 0.78);
+        }
+        .mac-tl-btn:active {
+            transform: scale(0.9);
+        }
+        .mac-tl-close {
+            background: #ff5f57;
+            border-color: #e0443e;
+        }
+        .mac-tl-min {
+            background: #febc2e;
+            border-color: #d89e24;
+        }
+        .mac-tl-zoom {
+            background: #28c840;
+            border-color: #1aab29;
+        }
+        .buddy-chat-drawer.is-expanded {
+            width: min(760px, calc(100vw - 24px));
+        }
+        .chat-mac-header {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 10px;
+        }
+        .chat-mac-header-main {
+            flex: 1;
+            min-width: 0;
+        }
+
+        /* ==========================================================================
+           24. NIGHT MODE (THEME-TINTED DARK iOS LIQUID GLASS)
+           ========================================================================== */
+        body.night-mode {
+            --panel-bg: var(--night-glass-panel, rgba(17, 24, 39, 0.72));
+            --text-main: #f8fafc;
+            --text-secondary: #cbd5e1;
+            --text-muted: #94a3b8;
+            --input-disabled: rgba(15, 23, 42, 0.65);
+            --clay-border: 1px solid rgba(255, 255, 255, 0.14);
+            --shadow-panel: 0 12px 36px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+            --shadow-card: 0 6px 20px rgba(0, 0, 0, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.10);
+            --shadow-btn: 0 4px 12px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+            --border-thick: 1.5px solid rgba(255, 255, 255, 0.16);
+            --border-med: 1.5px solid rgba(255, 255, 255, 0.12);
+        }
+
+        body.night-mode .brutal-panel,
+        body.night-mode .login-modal,
+        body.night-mode .kp-card,
+        body.night-mode .buddy-chat-drawer,
+        body.night-mode .alerts-popover,
+        body.night-mode .photo-lightbox-card,
+        body.night-mode .nf-presence-card,
+        body.night-mode .nf-composer-card,
+        body.night-mode .nf-post-card,
+        body.night-mode .nf-caught-up-card,
+        body.night-mode .newsfeed-header-card,
+        body.night-mode .photo-archive-card,
+        body.night-mode .eom-tally-card,
+        body.night-mode .eom-stat-tile,
+        body.night-mode .tally-mini-stat,
+        body.night-mode .pomo-card,
+        body.night-mode .view-mode-pomo-card {
+            background: var(--night-glass-panel, color-mix(in srgb, var(--accent-primary) 18%, rgba(12, 16, 28, 0.80))) !important;
+            border-color: rgba(255, 255, 255, 0.14) !important;
+            color: #f8fafc !important;
+        }
+
+        body.night-mode .brutal-panel.tinted-activity-square {
+            background: var(--night-glass-card, color-mix(in srgb, var(--accent-primary) 24%, rgba(12, 16, 28, 0.78))) !important;
+        }
+
+        body.night-mode .top-header-bar,
+        body.night-mode .kp-header,
+        body.night-mode .sidebar-profile-hero:not(.active) {
+            background: var(--night-glass-header, color-mix(in srgb, var(--accent-primary) 28%, rgba(15, 23, 42, 0.76))) !important;
+        }
+
+        body.night-mode .buddies-dropdown-trigger,
+        body.night-mode .sidebar-buddy-card:not(.active),
+        body.night-mode .sidebar-completion-card,
+        body.night-mode .skipped-buddy-box:not(.has-skips),
+        body.night-mode .tally-buddy-card,
+        body.night-mode .tally-mini-cal-box,
+        body.night-mode .profile-card-btn:not(.selected) {
+            background: color-mix(in srgb, var(--accent-primary) 14%, rgba(18, 24, 38, 0.74)) !important;
+            border-color: rgba(255, 255, 255, 0.14) !important;
+            color: #f8fafc !important;
+        }
+
+        body.night-mode .buddies-dropdown-trigger.is-viewing-buddy,
+        body.night-mode .sidebar-buddy-card.active,
+        body.night-mode .sidebar-hero-card.active,
+        body.night-mode .sidebar-tally-btn.active {
+            background: color-mix(in srgb, var(--accent-primary) 34%, rgba(18, 24, 38, 0.84)) !important;
+            border-color: var(--accent-bright) !important;
+            color: #ffffff !important;
+        }
+
+        /* Dark-Mode Streak Cards */
+        body.night-mode .sidebar-streak-card.zero-streak {
+            background: color-mix(in srgb, var(--accent-primary) 16%, rgba(18, 24, 38, 0.76)) !important;
+            border-color: rgba(255, 255, 255, 0.14) !important;
+        }
+        body.night-mode .sidebar-streak-card.active-streak {
+            background: linear-gradient(145deg, rgba(6, 78, 59, 0.68) 0%, rgba(16, 185, 129, 0.28) 100%) !important;
+            border-color: rgba(110, 231, 183, 0.35) !important;
+        }
+        body.night-mode .sidebar-streak-card.ended-streak {
+            background: linear-gradient(145deg, rgba(136, 19, 55, 0.65) 0%, rgba(244, 63, 94, 0.25) 100%) !important;
+            border-color: rgba(253, 164, 175, 0.32) !important;
+        }
+        body.night-mode .streak-main-line,
+        body.night-mode .streak-buddy-label {
+            color: #f8fafc !important;
+        }
+        body.night-mode .streak-sub-line {
+            color: #cbd5e1 !important;
+        }
+
+        /* Ensure high-contrast dark text on yellow / mint / soft pills in Night Mode */
+        body.night-mode .sidebar-avatar-edit-box,
+        body.night-mode .sidebar-role-pill,
+        body.night-mode .streak-status-pill.none,
+        body.night-mode .timetable-status-pill.partial,
+        body.night-mode .selected-pill-tag,
+        body.night-mode .pending-verify-pill.has-pending,
+        body.night-mode .view-mode-badge,
+        body.night-mode .verified-by-chip.is-self,
+        body.night-mode .eom-status-pill:not(.final),
+        body.night-mode .brand-pill,
+        body.night-mode .nav-logo-badge,
+        body.night-mode .meta-tag.partial-badge,
+        body.night-mode .tally-mini-day.partial,
+        body.night-mode .cal-day.dispute-day:not(.selected),
+        body.night-mode .past-stat-box.plants,
+        body.night-mode .eom-grand-banner,
+        body.night-mode .eom-grand-banner .kp-title {
+            color: #1e1b33 !important;
+        }
+        body.night-mode .duration-control-panel {
+            background: color-mix(in srgb, var(--accent-primary) 18%, rgba(16, 22, 38, 0.86)) !important;
+            border-color: rgba(255, 255, 255, 0.16) !important;
+            color: #f8fafc !important;
+        }
+        body.night-mode .pomo-slider-ticks {
+            color: #cbd5e1 !important;
+        }
+        body.night-mode .view-mode-plants-box {
+            background: linear-gradient(145deg, rgba(6, 78, 59, 0.45) 0%, rgba(16, 185, 129, 0.16) 100%) !important;
+            border-color: rgba(110, 231, 183, 0.28) !important;
+            color: #f8fafc !important;
+        }
+        body.night-mode .verified-by-chip:not(.is-self) {
+            color: #064e3b !important;
+        }
+        body.night-mode .cal-streak-panel {
+            background: var(--night-glass-header, color-mix(in srgb, var(--accent-primary) 26%, rgba(15, 23, 42, 0.80))) !important;
+            border-color: rgba(255, 255, 255, 0.16) !important;
+            color: #f8fafc !important;
+        }
+        body.night-mode .view-mode-pomo-status-box {
+            background: color-mix(in srgb, var(--accent-primary) 16%, rgba(16, 22, 38, 0.82)) !important;
+            border-color: rgba(255, 255, 255, 0.14) !important;
+            color: #f8fafc !important;
+        }
+        body.night-mode .view-mode-pomo-status-box.is-studying {
+            background: linear-gradient(145deg, rgba(136, 19, 55, 0.56) 0%, rgba(244, 63, 94, 0.22) 100%) !important;
+            border-color: rgba(253, 164, 175, 0.34) !important;
+        }
+        body.night-mode .view-mode-pomo-status-box.is-resting {
+            background: linear-gradient(145deg, rgba(12, 74, 110, 0.62) 0%, rgba(56, 189, 248, 0.22) 100%) !important;
+            border-color: rgba(125, 211, 252, 0.34) !important;
+        }
+        body.night-mode .view-mode-pomo-art {
+            background: rgba(255, 255, 255, 0.10) !important;
+            border-color: rgba(255, 255, 255, 0.14) !important;
+        }
+        body.night-mode .view-mode-live-pill.is-idle {
+            background: rgba(30, 41, 59, 0.86) !important;
+            color: #cbd5e1 !important;
+            border-color: rgba(255, 255, 255, 0.16) !important;
+        }
+        body.night-mode .pending-verify-pill.all-clear,
+        body.night-mode .presence-badge.is-offline {
+            background: rgba(30, 41, 59, 0.85) !important;
+            color: #cbd5e1 !important;
+            border-color: rgba(255, 255, 255, 0.16) !important;
+        }
+        body.night-mode .streak-status-pill.active,
+        body.night-mode .timetable-status-pill.verified {
+            color: #064e3b !important;
+        }
+        body.night-mode .streak-status-pill.ended {
+            color: #4c0519 !important;
+        }
+
+        /* Dark-Mode Timetable & Slots */
+        body.night-mode .timetable-scroll,
+        body.night-mode .imsg-thread {
+            background: color-mix(in srgb, var(--accent-primary) 12%, rgba(10, 14, 24, 0.68)) !important;
+            border: 1px solid rgba(255, 255, 255, 0.14) !important;
+            border-radius: 18px !important;
+            padding: 10px !important;
+        }
+        body.night-mode .slot-hour {
+            background: color-mix(in srgb, var(--accent-primary) 20%, rgba(20, 27, 45, 0.84)) !important;
+            border-color: rgba(255, 255, 255, 0.14) !important;
+            color: #f8fafc !important;
+        }
+        body.night-mode .slot-row.is-current-hour .slot-hour {
+            background: linear-gradient(145deg, #ca8a04 0%, #a16207 100%) !important;
+            color: #ffffff !important;
+        }
+        body.night-mode .slot-now-tag {
+            background: #1e1b33 !important;
+            color: #fde047 !important;
+        }
+        body.night-mode .slot-body {
+            background: rgba(15, 23, 42, 0.48) !important;
+            border: 1.5px dashed rgba(255, 255, 255, 0.14) !important;
+        }
+        body.night-mode .slot-body.has-events {
+            background: color-mix(in srgb, var(--accent-primary) 16%, rgba(18, 25, 42, 0.78)) !important;
+            border: 1px solid rgba(255, 255, 255, 0.16) !important;
+        }
+        body.night-mode .event-chip {
+            background: color-mix(in srgb, var(--accent-primary) 26%, rgba(22, 30, 50, 0.88)) !important;
+            border-color: rgba(255, 255, 255, 0.18) !important;
+            color: #f8fafc !important;
+        }
+        body.night-mode .timetable-status-pill.pending {
+            background: rgba(30, 41, 59, 0.88) !important;
+            color: #cbd5e1 !important;
+        }
+
+        body.night-mode .form-control,
+        body.night-mode .brutal-input,
+        body.night-mode select,
+        body.night-mode textarea {
+            background: rgba(12, 17, 30, 0.84) !important;
+            color: #f8fafc !important;
+            border-color: rgba(255, 255, 255, 0.16) !important;
+        }
+
+        body.night-mode .btn-secondary,
+        body.night-mode .alerts-bell-btn,
+        body.night-mode .tt-jump-btn,
+        body.night-mode .workspace-tab-btn:not(.active),
+        body.night-mode .nf-tag-chip:not(.active),
+        body.night-mode .nf-react-btn:not(.active),
+        body.night-mode .avatar-icon-btn:not(.active),
+        body.night-mode .focus-toggle-btn:not(.is-on),
+        body.night-mode .cal-day:not(.selected):not(.verified-day):not(.skipped-day) {
+            background: color-mix(in srgb, var(--accent-primary) 18%, rgba(22, 30, 48, 0.80)) !important;
+            color: #f8fafc !important;
+            border-color: rgba(255, 255, 255, 0.14) !important;
+        }
+
+        body.night-mode .meta-tag,
+        body.night-mode .nf-status-badge,
+        body.night-mode .nf-comments-box,
+        body.night-mode .verify-box,
+        body.night-mode .task-item,
+        body.night-mode .empty-state {
+            background: color-mix(in srgb, var(--accent-primary) 14%, rgba(20, 27, 45, 0.74)) !important;
+            color: #e2e8f0 !important;
+            border-color: rgba(255, 255, 255, 0.12) !important;
+        }
+
+        body.night-mode .chat-msg-row.buddy .chat-bubble {
+            background: color-mix(in srgb, var(--accent-primary) 18%, rgba(22, 30, 48, 0.88)) !important;
+            color: #f8fafc !important;
+            border-color: rgba(255, 255, 255, 0.14) !important;
+        }
+
+        body.night-mode .newsfeed-shell {
+            background: var(--bg-page);
+            background-image: var(--bg-gradient);
+            border-color: rgba(255, 255, 255, 0.18);
+        }
+
+        body.night-mode .chat-edge-indicator,
+        body.night-mode .newsfeed-edge-indicator {
+            background: color-mix(in srgb, var(--accent-primary) 24%, rgba(15, 23, 42, 0.86)) !important;
+            color: #f8fafc !important;
+            border-color: rgba(255, 255, 255, 0.18) !important;
+        }
+
+        /* Night Mode: Delete/Close Icon Buttons */
+        body.night-mode .delete-icon-btn {
+            background: color-mix(in srgb, var(--accent-primary) 22%, rgba(22, 30, 48, 0.88)) !important;
+            color: #f8fafc !important;
+            border-color: rgba(255, 255, 255, 0.18) !important;
+        }
+        body.night-mode .delete-icon-btn:hover {
+            background: rgba(244, 63, 94, 0.82) !important;
+            color: #ffffff !important;
+        }
+
+        /* Night Mode: Live Toast Notifications */
+        body.night-mode .toast-card {
+            background: color-mix(in srgb, var(--accent-primary) 24%, rgba(14, 20, 34, 0.92)) !important;
+            border-color: rgba(255, 255, 255, 0.18) !important;
+            color: #f8fafc !important;
+            backdrop-filter: blur(18px) saturate(160%);
+            -webkit-backdrop-filter: blur(18px) saturate(160%);
+        }
+        body.night-mode .toast-card.toast-verify {
+            background: linear-gradient(145deg, rgba(16, 185, 129, 0.24) 0%, rgba(14, 20, 34, 0.94) 100%) !important;
+            border-color: rgba(110, 231, 183, 0.34) !important;
+        }
+        body.night-mode .toast-card.toast-chat {
+            background: linear-gradient(145deg, rgba(250, 204, 21, 0.22) 0%, rgba(14, 20, 34, 0.94) 100%) !important;
+            border-color: rgba(253, 224, 71, 0.34) !important;
+        }
+        body.night-mode .toast-card.toast-status {
+            background: linear-gradient(145deg, color-mix(in srgb, var(--accent-primary) 30%, rgba(14, 20, 34, 0.92)) 0%, rgba(14, 20, 34, 0.95) 100%) !important;
+        }
+        body.night-mode .toast-sender-pill:not(.toast-countdown-pill) {
+            background: color-mix(in srgb, var(--accent-primary) 28%, rgba(24, 32, 52, 0.92)) !important;
+            color: #f8fafc !important;
+            border: 1px solid rgba(255, 255, 255, 0.16) !important;
+        }
+        body.night-mode .toast-countdown-pill {
+            color: #1e1b33 !important;
+        }
+        body.night-mode .toast-live-pill {
+            background: rgba(15, 23, 42, 0.92) !important;
+            border: 1px solid rgba(74, 222, 128, 0.35) !important;
+        }
+        body.night-mode .toast-title-line {
+            color: #f8fafc !important;
+        }
+        body.night-mode .toast-body-line,
+        body.night-mode .toast-time-text {
+            color: #cbd5e1 !important;
+        }
+
+        /* Night Mode: Buddy Chat Drawer, Pills, Feed & Compose Bar */
+        body.night-mode .chat-feed {
+            background: color-mix(in srgb, var(--accent-primary) 12%, rgba(10, 14, 24, 0.74)) !important;
+            border: 1px solid rgba(255, 255, 255, 0.14) !important;
+        }
+        body.night-mode .chat-recipient-bar {
+            background: color-mix(in srgb, var(--accent-primary) 14%, rgba(16, 22, 38, 0.78)) !important;
+            border-color: rgba(255, 255, 255, 0.14) !important;
+        }
+        body.night-mode .chat-target-chip:not(.active),
+        body.night-mode .chat-member-pill {
+            background: color-mix(in srgb, var(--accent-primary) 18%, rgba(20, 27, 45, 0.88)) !important;
+            color: #f8fafc !important;
+            border-color: rgba(255, 255, 255, 0.16) !important;
+        }
+        body.night-mode .chat-target-chip:not(.active):hover {
+            background: color-mix(in srgb, var(--accent-primary) 32%, rgba(26, 35, 58, 0.92)) !important;
+            color: #ffffff !important;
+        }
+        body.night-mode .imessage-header-cluster {
+            background: color-mix(in srgb, var(--accent-primary) 20%, rgba(18, 24, 40, 0.84)) !important;
+            border-color: rgba(255, 255, 255, 0.16) !important;
+            color: #f8fafc !important;
+        }
+        body.night-mode .chat-compose-form {
+            background: color-mix(in srgb, var(--accent-primary) 16%, rgba(16, 22, 36, 0.88)) !important;
+            border-color: rgba(255, 255, 255, 0.18) !important;
+        }
+        body.night-mode .chat-group-create-row input {
+            background: rgba(12, 17, 30, 0.86) !important;
+            color: #f8fafc !important;
+            border-color: rgba(255, 255, 255, 0.16) !important;
+        }
+        body.night-mode .nudge-chip-btn:not(.share-progress) {
+            background: color-mix(in srgb, var(--accent-primary) 18%, rgba(20, 27, 45, 0.84)) !important;
+            color: #f8fafc !important;
+            border-color: rgba(255, 255, 255, 0.16) !important;
+        }
+        body.night-mode .nudge-chip-btn:not(.share-progress):hover {
+            background: var(--yellow-pop) !important;
+            color: #1e1b33 !important;
+        }
+        body.night-mode .chat-verify-event-card {
+            background: linear-gradient(145deg, rgba(6, 78, 59, 0.65) 0%, rgba(16, 185, 129, 0.24) 100%) !important;
+            color: #f8fafc !important;
+            border-color: rgba(110, 231, 183, 0.3) !important;
+        }
+        body.night-mode .chat-progress-card {
+            color: #1e1b33 !important;
+        }
+
+        /* Night Mode: Skipped Summary Cards, Calendar Skipped/Verified Days, Sidebar Logout */
+        body.night-mode .skipped-buddy-box.has-skips {
+            background: linear-gradient(145deg, rgba(136, 19, 55, 0.62) 0%, rgba(244, 63, 94, 0.24) 100%) !important;
+            border-color: rgba(253, 164, 175, 0.34) !important;
+            color: #f8fafc !important;
+        }
+        body.night-mode .cal-day.skipped-day:not(.selected) {
+            background: linear-gradient(145deg, rgba(136, 19, 55, 0.65) 0%, rgba(244, 63, 94, 0.25) 100%) !important;
+            border-color: rgba(253, 164, 175, 0.36) !important;
+            color: #f8fafc !important;
+        }
+        body.night-mode .cal-day.verified-day:not(.selected) {
+            background: linear-gradient(145deg, rgba(6, 78, 59, 0.68) 0%, rgba(16, 185, 129, 0.28) 100%) !important;
+            border-color: rgba(110, 231, 183, 0.36) !important;
+            color: #f8fafc !important;
+        }
+        body.night-mode .sidebar-footer-logout .sidebar-nav-row-btn {
+            background: color-mix(in srgb, var(--accent-primary) 18%, rgba(20, 27, 45, 0.86)) !important;
+            color: #f8fafc !important;
+            border-color: rgba(255, 255, 255, 0.16) !important;
+        }
+        body.night-mode .sidebar-footer-logout .sidebar-nav-row-btn:hover {
+            background: rgba(244, 63, 94, 0.32) !important;
+            border-color: rgba(253, 164, 175, 0.4) !important;
+        }
+
+        /* Night Mode: Alerts Count Pill, Harvested Plant Cards, Pomodoro Stage & Kill Plant Modal */
+        body.night-mode .alerts-count-pill:not(.unread) {
+            color: #1e1b33 !important;
+        }
+        body.night-mode .harvest-plant-card.is-alive {
+            background: linear-gradient(145deg, rgba(6, 78, 59, 0.65) 0%, rgba(16, 185, 129, 0.24) 100%) !important;
+            border-color: rgba(110, 231, 183, 0.34) !important;
+            color: #f8fafc !important;
+        }
+        body.night-mode .harvest-plant-card.is-dead {
+            background: linear-gradient(145deg, rgba(136, 19, 55, 0.62) 0%, rgba(244, 63, 94, 0.24) 100%) !important;
+            border-color: rgba(253, 164, 175, 0.34) !important;
+            color: #f8fafc !important;
+        }
+        body.night-mode .harvest-plant-name {
+            color: #f8fafc !important;
+        }
+        body.night-mode .harvest-plant-meta {
+            color: #cbd5e1 !important;
+        }
+
+        body.night-mode .pomo-stage-card,
+        body.night-mode .pomo-stage-card.mode-rest,
+        body.night-mode.pomo-focus-dark #pomoStageCard {
+            background: var(--night-glass-card, color-mix(in srgb, var(--accent-primary) 22%, rgba(14, 20, 34, 0.88))) !important;
+            border-color: rgba(255, 255, 255, 0.16) !important;
+            color: #f8fafc !important;
+        }
+        body.night-mode .pomo-phase-banner.study {
+            color: #1e1b33 !important;
+        }
+        body.night-mode .pomo-mode-toggle {
+            background: color-mix(in srgb, var(--accent-primary) 16%, rgba(16, 22, 38, 0.86)) !important;
+            border-color: rgba(255, 255, 255, 0.16) !important;
+        }
+        body.night-mode .pomo-mode-btn:not(.active) {
+            color: #cbd5e1 !important;
+        }
+        body.night-mode .plant-pedestal {
+            background: color-mix(in srgb, var(--accent-primary) 18%, rgba(20, 27, 45, 0.86)) !important;
+            border-color: rgba(255, 255, 255, 0.16) !important;
+        }
+        body.night-mode .plant-stage-badge {
+            background: color-mix(in srgb, var(--accent-primary) 20%, rgba(20, 27, 45, 0.88)) !important;
+            color: #f8fafc !important;
+            border-color: rgba(255, 255, 255, 0.16) !important;
+        }
+        body.night-mode .species-chip:not(.active) {
+            background: color-mix(in srgb, var(--accent-primary) 18%, rgba(20, 27, 45, 0.86)) !important;
+            color: #f8fafc !important;
+            border-color: rgba(255, 255, 255, 0.16) !important;
+        }
+        body.night-mode .species-chip:hover:not(:disabled):not(.active) {
+            background: color-mix(in srgb, var(--accent-primary) 30%, rgba(26, 35, 58, 0.92)) !important;
+        }
+        body.night-mode .species-thumb-box {
+            background: rgba(255, 255, 255, 0.10) !important;
+        }
+        body.night-mode .timer-readout {
+            color: #f8fafc !important;
+        }
+
+        body.night-mode .kp-step-pill {
+            background: color-mix(in srgb, var(--accent-primary) 22%, rgba(20, 27, 45, 0.88)) !important;
+            color: #f8fafc !important;
+            border: 1px solid rgba(255, 255, 255, 0.16) !important;
+        }
+        body.night-mode .kp-callout {
+            background: linear-gradient(145deg, rgba(136, 19, 55, 0.56) 0%, rgba(244, 63, 94, 0.22) 100%) !important;
+            color: #f8fafc !important;
+            border-color: rgba(253, 164, 175, 0.34) !important;
+            border-left: 5px solid #fb7185 !important;
+        }
+
+        /* Fast, Very Subtle Falling Stars in Night Mode */
+        .night-falling-stars {
+            display: none;
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 0;
+            overflow: hidden;
+        }
+        body.night-mode .profile-card-btn.selected,
+        body.night-mode .profile-card-btn.selected-ken,
+        body.night-mode .profile-card-btn.selected-telle,
+        body.night-mode .profile-card-btn.selected-tala,
+        body.night-mode .profile-card-btn.selected-xy,
+        body.night-mode .profile-card-btn.selected-kyobs,
+        body.night-mode .profile-card-btn.selected-jp {
+            background: color-mix(in srgb, var(--accent-primary) 34%, rgba(18, 24, 38, 0.88)) !important;
+            border-color: var(--accent-bright) !important;
+            color: #ffffff !important;
+        }
+        body.night-mode .login-forgot-btn {
+            color: #cbd5e1 !important;
+        }
+        body.night-mode .login-forgot-btn:hover {
+            color: #fde047 !important;
+        }
+        body.night-mode .login-forgot-msg {
+            background: color-mix(in srgb, var(--accent-primary) 22%, rgba(20, 27, 45, 0.90)) !important;
+            color: #fde047 !important;
+            border-color: rgba(253, 224, 71, 0.35) !important;
+        }
+
+        /* Subtle, Infrequent Twinkling Stars in Night Mode */
+        .night-twinkle-star {
+            position: absolute;
+            width: var(--sz, 2.5px);
+            height: var(--sz, 2.5px);
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.85);
+            box-shadow: 0 0 6px rgba(255, 255, 255, 0.45);
+            opacity: 0.08;
+            animation: nightStarTwinkle var(--dur, 8s) ease-in-out var(--delay, 0s) infinite;
+            will-change: opacity, transform;
+        }
+        @keyframes nightStarTwinkle {
+            0%, 72%, 100% {
+                opacity: 0.06;
+                transform: scale(0.85);
+            }
+            84% {
+                opacity: var(--peak, 0.46);
+                transform: scale(1.25);
+            }
+            92% {
+                opacity: 0.14;
+                transform: scale(0.95);
+            }
+        }
+
+        .login-night-btn {
+            position: fixed;
+            top: 18px;
+            right: 18px;
+            z-index: 30;
+            padding: 8px 13px;
+            gap: 6px;
+        }
+        body.night-mode .night-falling-stars {
+            display: block;
+        }
+        .night-star-streak {
+            position: absolute;
+            width: 85px;
+            height: 1.5px;
+            border-radius: 999px;
+            background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.45) 78%, rgba(255, 255, 255, 0.82) 100%);
+            opacity: 0;
+            transform: rotate(32deg) translate3d(0, 0, 0);
+            animation: nightStarFall var(--dur, 1.4s) linear var(--delay, 0s) infinite;
+            will-change: transform, opacity;
+        }
+        .night-star-streak::after {
+            content: '';
+            position: absolute;
+            right: 0;
+            top: 50%;
+            width: 3px;
+            height: 3px;
+            border-radius: 50%;
+            transform: translateY(-50%);
+            background: rgba(255, 255, 255, 0.85);
+            box-shadow: 0 0 6px rgba(255, 255, 255, 0.55);
+        }
+        @keyframes nightStarFall {
+            0% {
+                opacity: 0;
+                transform: rotate(32deg) translate3d(-120px, 0, 0);
+            }
+            15% {
+                opacity: var(--peak, 0.32);
+            }
+            65% {
+                opacity: var(--peak, 0.26);
+            }
+            100% {
+                opacity: 0;
+                transform: rotate(32deg) translate3d(520px, 0, 0);
+            }
+        }
+
     </style>
 </head>
 <body data-theme="ken">
+    <div id="nightFallingStars" class="night-falling-stars" aria-hidden="true">
+        <span class="night-star-streak" style="top:6%; left:8%; --dur:1.25s; --delay:0.2s; --peak:0.30;"></span>
+        <span class="night-star-streak" style="top:14%; left:34%; --dur:1.45s; --delay:1.8s; --peak:0.26;"></span>
+        <span class="night-star-streak" style="top:4%; left:62%; --dur:1.15s; --delay:0.9s; --peak:0.34;"></span>
+        <span class="night-star-streak" style="top:22%; left:78%; --dur:1.55s; --delay:2.6s; --peak:0.24;"></span>
+        <span class="night-star-streak" style="top:31%; left:14%; --dur:1.35s; --delay:3.4s; --peak:0.28;"></span>
+        <span class="night-star-streak" style="top:18%; left:48%; --dur:1.20s; --delay:4.1s; --peak:0.32;"></span>
+        <span class="night-star-streak" style="top:42%; left:66%; --dur:1.40s; --delay:1.3s; --peak:0.25;"></span>
+        <span class="night-star-streak" style="top:52%; left:22%; --dur:1.30s; --delay:2.9s; --peak:0.27;"></span>
+        <span class="night-star-streak" style="top:10%; left:86%; --dur:1.18s; --delay:3.7s; --peak:0.30;"></span>
+        <span class="night-star-streak" style="top:64%; left:54%; --dur:1.50s; --delay:0.5s; --peak:0.22;"></span>
+        <span class="night-star-streak" style="top:36%; left:4%; --dur:1.28s; --delay:4.8s; --peak:0.28;"></span>
+        <span class="night-star-streak" style="top:72%; left:38%; --dur:1.38s; --delay:2.1s; --peak:0.24;"></span>
+        <span class="night-twinkle-star" style="top:8%; left:12%; --sz:2px; --dur:7.5s; --delay:0.4s; --peak:0.44;"></span>
+        <span class="night-twinkle-star" style="top:15%; left:26%; --sz:2.5px; --dur:9.2s; --delay:3.1s; --peak:0.40;"></span>
+        <span class="night-twinkle-star" style="top:7%; left:44%; --sz:2px; --dur:8.4s; --delay:5.6s; --peak:0.48;"></span>
+        <span class="night-twinkle-star" style="top:19%; left:68%; --sz:3px; --dur:10.5s; --delay:1.7s; --peak:0.42;"></span>
+        <span class="night-twinkle-star" style="top:11%; left:88%; --sz:2px; --dur:7.8s; --delay:4.4s; --peak:0.46;"></span>
+        <span class="night-twinkle-star" style="top:28%; left:6%; --sz:2.5px; --dur:9.8s; --delay:6.2s; --peak:0.38;"></span>
+        <span class="night-twinkle-star" style="top:33%; left:36%; --sz:2px; --dur:8.8s; --delay:2.3s; --peak:0.44;"></span>
+        <span class="night-twinkle-star" style="top:26%; left:57%; --sz:2px; --dur:11.0s; --delay:7.1s; --peak:0.40;"></span>
+        <span class="night-twinkle-star" style="top:39%; left:82%; --sz:2.5px; --dur:7.2s; --delay:0.9s; --peak:0.45;"></span>
+        <span class="night-twinkle-star" style="top:48%; left:18%; --sz:2px; --dur:9.5s; --delay:4.9s; --peak:0.38;"></span>
+        <span class="night-twinkle-star" style="top:54%; left:46%; --sz:3px; --dur:10.2s; --delay:8.0s; --peak:0.42;"></span>
+        <span class="night-twinkle-star" style="top:46%; left:74%; --sz:2px; --dur:8.1s; --delay:1.2s; --peak:0.46;"></span>
+        <span class="night-twinkle-star" style="top:61%; left:92%; --sz:2.5px; --dur:9.0s; --delay:5.3s; --peak:0.40;"></span>
+        <span class="night-twinkle-star" style="top:68%; left:9%; --sz:2px; --dur:7.6s; --delay:2.8s; --peak:0.44;"></span>
+        <span class="night-twinkle-star" style="top:74%; left:29%; --sz:2.5px; --dur:10.8s; --delay:6.7s; --peak:0.36;"></span>
+        <span class="night-twinkle-star" style="top:66%; left:61%; --sz:2px; --dur:8.6s; --delay:3.9s; --peak:0.45;"></span>
+        <span class="night-twinkle-star" style="top:82%; left:48%; --sz:2px; --dur:9.4s; --delay:0.6s; --peak:0.40;"></span>
+        <span class="night-twinkle-star" style="top:86%; left:77%; --sz:3px; --dur:11.2s; --delay:4.2s; --peak:0.42;"></span>
+        <span class="night-twinkle-star" style="top:79%; left:16%; --sz:2px; --dur:8.3s; --delay:7.4s; --peak:0.38;"></span>
+        <span class="night-twinkle-star" style="top:91%; left:34%; --sz:2.5px; --dur:9.9s; --delay:1.9s; --peak:0.44;"></span>
+    </div>
     <div id="loginWaveLayer" aria-hidden="true"></div>
 
     <!-- ======================================================================
          PASSWORDLESS SPOTLIGHT LOGIN SCREEN (AUTOMATIC DUAL 8-BIT MUSIC)
          ====================================================================== -->
     <section id="loginScreen" aria-label="Profile Login Screen">
+        <button type="button" id="loginNightModeBtn" class="alerts-bell-btn login-night-btn" onclick="toggleNightMode()" aria-label="Toggle Night Mode" title="Toggle Night Mode">
+            <span id="loginNightModeIcon" aria-hidden="true" style="font-size:0.95rem; line-height:1;">🌙</span>
+            <span id="loginNightModeLabel" style="font-size:0.74rem; font-weight:800;">Night</span>
+        </button>
         <div class="brutal-panel login-modal">
-            <div class="brand-pill">StudySync Accountability</div>
+            <div class="brand-pill">GirlsTrack™ Accountability</div>
             <h1 class="login-title">Choose Your Profile</h1>
             <div class="profile-grid" id="loginProfileGrid">
                 <button type="button" id="loginCard-Ken" class="profile-card-btn" onclick="selectLoginProfile('Ken', event)">
@@ -4832,7 +5567,7 @@
                     <span id="selectedBadge-Telle" class="selected-pill-tag hidden">Selected</span>
                 </button>
                 <button type="button" id="loginCard-Tala" class="profile-card-btn" onclick="selectLoginProfile('Tala', event)">
-                    <div id="avatar-Tala" class="avatar-box avatar-tal">T</div>
+                    <div id="avatar-Tala" class="avatar-box avatar-tala">T</div>
                     <div class="profile-name">Tala</div>
                     <span id="selectedBadge-Tala" class="selected-pill-tag hidden">Selected</span>
                 </button>
@@ -4846,14 +5581,30 @@
                     <div class="profile-name">Kyobs</div>
                     <span id="selectedBadge-Kyobs" class="selected-pill-tag hidden">Selected</span>
                 </button>
+                <button type="button" id="loginCard-JP" class="profile-card-btn" onclick="selectLoginProfile('JP', event)">
+                    <div id="avatar-JP" class="avatar-box avatar-jp">J</div>
+                    <div class="profile-name">JP</div>
+                    <span id="selectedBadge-JP" class="selected-pill-tag hidden">Selected</span>
+                </button>
             </div>
 
             <div id="loginVerifyCard" class="verify-box hidden">
                 <div class="verify-header">
-                    <div class="verify-shield" aria-hidden="true">✓</div>
+                    <div class="verify-shield" aria-hidden="true">🔒</div>
                     <div>
                         <div id="loginVerifyTitle" class="verify-title">Enter Workspace as Ken</div>
                     </div>
+                </div>
+                <div class="login-pass-wrap">
+                    <div class="login-pass-row">
+                        <input type="password" id="loginPasswordInput" class="form-control" placeholder="Enter password..." autocomplete="current-password" onkeydown="if(event.key==='Enter'){event.preventDefault();confirmLogin();}" />
+                        <button type="button" id="loginTogglePassBtn" class="btn-secondary" style="padding:8px 11px; font-size:0.76rem; flex-shrink:0;" onclick="toggleLoginPasswordVisibility()" title="Show/Hide Password">👁</button>
+                    </div>
+                    <div id="loginPasswordError" class="login-pass-error hidden"></div>
+                    <div class="login-forgot-row">
+                        <button type="button" class="login-forgot-btn" onclick="showForgotPasswordHint()">Forgot password?</button>
+                    </div>
+                    <div id="loginForgotMsg" class="login-forgot-msg hidden">Kalimtan ang password? Call 8700-Jollibee Delivery (Chat Ken)</div>
                 </div>
                 <button type="button" id="loginConfirmBtn" class="btn-primary" onclick="confirmLogin()">
                     Enter Workspace as Ken
@@ -4873,8 +5624,8 @@
                 <!-- Top Brand Strip -->
                 <div class="sidebar-top-bar">
                     <div style="display:flex; align-items:center; gap:8px;">
-                        <div class="nav-logo-badge" style="width:30px; height:30px; font-size:0.95rem;">S</div>
-                        <span class="nav-title" style="font-size:0.96rem;">STUDYSYNC</span>
+                        <div class="nav-logo-badge" style="width:30px; height:30px; font-size:0.95rem;">G</div>
+                        <span class="nav-title" style="font-size:0.96rem;">GIRLSTRACK™</span>
                     </div>
                 </div>
 
@@ -4926,7 +5677,7 @@
                                 <span class="sidebar-buddy-name">Year-End Summary</span>
                                 <span class="sidebar-role-pill" style="background:var(--yellow-pop);">DEC 31</span>
                             </div>
-                            <div class="mono" style="font-size:0.66rem; font-weight:700; opacity:0.88;">5-Buddy Annual Report</div>
+                            <div class="mono" style="font-size:0.66rem; font-weight:700; opacity:0.88;">6-Buddy Annual Report</div>
                         </div>
                     </button>
                 </div>
@@ -4955,7 +5706,7 @@
                         <span>↪ Log Out / Switch Account</span>
                         <span class="mono">&rsaquo;</span>
                     </button>
-                    <div class="mono" style="font-size:0.64rem; font-weight:700; color:var(--text-muted); text-align:center;">StudySync • Live</div>
+                    <div class="mono" style="font-size:0.64rem; font-weight:700; color:var(--text-muted); text-align:center;">GirlsTrack™ • Live</div>
                 </div>
             </aside>
 
@@ -5024,6 +5775,7 @@
                             <div>
                                 <div class="workspace-heading-group">
                                     <h1 id="workspaceHeading" class="workspace-heading">Ken's Workspace</h1>
+                                    <button type="button" id="editWorkspaceNameBtn" class="tt-jump-btn" onclick="openWorkspaceNameModal()" title="Edit Workspace Name" aria-label="Edit Workspace Name" style="padding:4px 9px; font-size:0.72rem;">✏️ Rename</button>
                                     <span id="headerViewModeBadge" class="view-mode-badge hidden">
                                         <span class="view-mode-dot"></span>View Mode
                                     </span>
@@ -5032,6 +5784,11 @@
                             </div>
 
                         <div class="top-header-actions">
+                            <button type="button" id="headerNightModeBtn" class="alerts-bell-btn" onclick="toggleNightMode()" aria-label="Toggle Night Mode" title="Toggle Night Mode" style="padding:7px 11px; gap:5px;">
+                                <span id="headerNightModeIcon" aria-hidden="true" style="font-size:0.95rem; line-height:1;">🌙</span>
+                                <span id="headerNightModeLabel" style="font-size:0.74rem; font-weight:800;">Night</span>
+                            </button>
+
                             <button type="button" id="headerCalendarBtn" class="alerts-bell-btn" onclick="switchPrimarySection('calendar')" aria-label="Calendar" title="Calendar &amp; Photo Archive" style="padding:7px 11px; gap:6px;">
                                 <span aria-hidden="true" style="font-size:1rem; line-height:1;">📅</span>
                                 <span style="font-size:0.76rem; font-weight:800;">Calendar</span>
@@ -5091,9 +5848,6 @@
                         <nav class="brutal-panel workspace-tabs-bar" aria-label="Workspace Sections">
                             <button type="button" id="viewTabBtn-overview" class="workspace-tab-btn active" onclick="switchWorkspaceViewTab('overview')">
                                 <span>📋</span> Overview &amp; Log
-                            </button>
-                            <button type="button" id="viewTabBtn-calendar" class="workspace-tab-btn" onclick="switchWorkspaceViewTab('calendar')">
-                                <span>📅</span> Calendar
                             </button>
                             <button type="button" id="viewTabBtn-pomodoro" class="workspace-tab-btn" onclick="switchWorkspaceViewTab('pomodoro')">
                                 <span>🌿</span> Pomodoro
@@ -5309,9 +6063,14 @@
         <!-- Right-to-Left Slide-In Buddy Chat Drawer -->
         <div id="chatDrawerBackdrop" class="chat-drawer-backdrop" onclick="closeBuddyChatDrawer()" aria-hidden="true"></div>
         <aside id="buddyChatDrawer" class="buddy-chat-drawer" aria-label="Buddy Chat Drawer">
-            <div class="section-header" style="margin-bottom:10px;">
-                <div>
-                    <h2 class="section-title">StudySync Squad &bull; Buddy Chat</h2>
+            <div class="chat-mac-header">
+                <div class="mac-traffic-lights" role="group" aria-label="Chat Window Controls" style="margin-top:4px;">
+                    <button type="button" class="mac-tl-btn mac-tl-close" onclick="closeBuddyChatDrawer()" aria-label="Close Buddy Chat" title="Close">&times;</button>
+                    <button type="button" class="mac-tl-btn mac-tl-min" onclick="closeBuddyChatDrawer()" aria-label="Minimize Buddy Chat" title="Minimize">&minus;</button>
+                    <button type="button" class="mac-tl-btn mac-tl-zoom" onclick="toggleBuddyChatExpand()" aria-label="Expand Buddy Chat" title="Expand / Restore">+</button>
+                </div>
+                <div class="chat-mac-header-main">
+                    <h2 class="section-title">GirlsTrack™ Squad &bull; Buddy Chat</h2>
                     <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap; margin-top:4px;">
                         <label class="mono" style="font-size:0.68rem; font-weight:800; display:inline-flex; align-items:center; gap:4px;">
                             <span>⏱ Auto-Clear:</span>
@@ -5325,7 +6084,6 @@
                         <span class="meta-tag mono">Live Synced</span>
                     </div>
                 </div>
-                <button type="button" class="delete-icon-btn" onclick="closeBuddyChatDrawer()" aria-label="Close Buddy Chat" title="Close Chat">&times;</button>
             </div>
             <div id="chatRecipientBar" class="chat-recipient-bar"></div>
             <div id="buddyChatFeed" class="chat-feed" aria-live="polite"></div>
@@ -5359,7 +6117,7 @@
                     <div>
                         <div id="eomGrandMonthTitle" style="font-size:1rem; font-weight:800; text-transform:uppercase;">Monthly Tally Ready!</div>
                         <div id="eomLoginPopupText" style="font-size:0.86rem; font-weight:700; color:var(--text-secondary); margin-top:3px;">
-                            Today is the last day of the month! Your head-to-head Monthly Tally comparing all 5 buddies is now unlocked.
+                            Today is the last day of the month! Your head-to-head Monthly Tally comparing all 6 buddies is now unlocked.
                         </div>
                     </div>
                 </div>
@@ -5530,11 +6288,19 @@
                 </div>
 
                 <div>
-                    <div class="form-label">Theme Edit</div>
+                    <label for="customPageNameInput" class="form-label">Page Name</label>
+                    <input type="text" id="customPageNameInput" class="form-control" maxlength="32" placeholder="e.g. Ken's Study Den" style="padding:8px 10px; font-size:0.84rem;" />
+                </div>
+
+                <div>
+                    <div class="form-label">Theme Background &amp; Motif Overhaul</div>
                     <div id="themeMotifGrid" class="avatar-swatch-grid"></div>
-                    <div style="display:flex; align-items:center; gap:8px; margin-top:8px;">
-                        <label for="customThemeColorInput" class="mono" style="font-size:0.7rem; font-weight:800;">Custom Accent:</label>
-                        <input type="color" id="customThemeColorInput" value="#6b21a8" onchange="selectCustomThemeColor(this.value)" style="width:42px; height:28px; border:var(--clay-border); box-shadow:var(--shadow-card); border-radius:4px; cursor:pointer; padding:0;">
+                    <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-top:10px;">
+                        <div style="display:flex; align-items:center; gap:8px;">
+                            <label for="customThemeColorInput" class="mono" style="font-size:0.7rem; font-weight:800;">Custom Background:</label>
+                            <input type="color" id="customThemeColorInput" value="#6b21a8" oninput="selectCustomThemeColor(this.value)" onchange="selectCustomThemeColor(this.value)" style="width:42px; height:28px; border:var(--clay-border); box-shadow:var(--shadow-card); border-radius:6px; cursor:pointer; padding:0;">
+                        </div>
+                        <button type="button" id="modalNightModeBtn" class="btn-secondary" style="padding:6px 12px; font-size:0.74rem;" onclick="toggleNightMode()">🌙 Night Mode: OFF</button>
                     </div>
                 </div>
 
@@ -5544,6 +6310,29 @@
                         <input type="file" id="avatarPhotoUpload" accept="image/*" style="display:none;" onchange="handleAvatarPhotoUpload(event)">
                     </label>
                     <button type="button" class="btn-mint-brutal" style="flex:1;" onclick="saveCustomizedAvatar()">Save Changes</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======================================================================
+         SEPARATE WORKSPACE NAME EDITOR MODAL
+         ====================================================================== -->
+    <div id="workspaceNameModal" class="kp-overlay" style="display:none;">
+        <div class="kp-card" style="max-width:420px;">
+            <div class="kp-header" style="background:var(--header-strip);">
+                <div class="kp-title">✏️ Edit Workspace Name</div>
+                <button type="button" class="delete-icon-btn" onclick="closeWorkspaceNameModal()" aria-label="Close">&times;</button>
+            </div>
+            <div class="kp-body" style="gap:14px;">
+                <div class="form-group" style="margin-bottom:0;">
+                    <label for="workspaceNameInput" class="form-label">Workspace Name</label>
+                    <input type="text" id="workspaceNameInput" class="form-control" maxlength="40" placeholder="e.g. Ken's Workspace" onkeydown="if(event.key==='Enter'){event.preventDefault();saveWorkspaceName();}" />
+                </div>
+                <div class="kp-actions">
+                    <button type="button" class="btn-secondary" onclick="resetWorkspaceName()">Reset Default</button>
+                    <button type="button" class="btn-secondary" onclick="closeWorkspaceNameModal()">Cancel</button>
+                    <button type="button" class="btn-mint-brutal" style="flex:1;" onclick="saveWorkspaceName()">Save Name</button>
                 </div>
             </div>
         </div>
@@ -5560,7 +6349,7 @@
             </div>
             <div class="kp-body">
                 <div style="font-size:0.82rem; font-weight:700; color:var(--text-secondary);">
-                    Connect to your standalone StudySync server (<code>node server.js</code>) via an <strong>HTTPS</strong> endpoint for real-time multi-device sync via Server-Sent Events (SSE).
+                    Connect to your standalone GirlsTrack™ server (<code>node server.js</code>) via an <strong>HTTPS</strong> endpoint for real-time multi-device sync via Server-Sent Events (SSE).
                 </div>
                 <div class="form-group" style="margin-bottom:0;">
                     <label class="form-label" for="backendUrlInput">Backend Server URL (HTTPS)</label>
@@ -5761,6 +6550,31 @@
                         116.54, 0, 174.61, 0, 98.00, 0, 130.81, 0,
                         87.31, 0, 130.81, 0, 116.54, 0, 174.61, 0,
                         130.81, 0, 98.00, 0, 87.31, 0, 130.81, 0
+                    ]
+                },
+                JP: {
+                    tempo: 120,
+                    leadType: 'triangle',
+                    leadGain: 0.048,
+                    leadStaccato: 0.9,
+                    shimmer: true,
+                    bassType: 'sine',
+                    bassGain: 0.068,
+                    bassLegato: 1.3,
+                    hatFreq: 5600,
+                    hatGain: 0.011,
+                    snare: false,
+                    leadHz: [
+                        392.00, 440.00, 523.25, 659.25, 587.33, 523.25, 440.00, 0,
+                        392.00, 523.25, 659.25, 783.99, 659.25, 587.33, 523.25, 0,
+                        440.00, 523.25, 587.33, 659.25, 783.99, 659.25, 587.33, 523.25,
+                        392.00, 440.00, 523.25, 587.33, 523.25, 0, 392.00, 0
+                    ],
+                    bassHz: [
+                        65.41, 0, 130.81, 0, 98.00, 0, 130.81, 0,
+                        87.31, 0, 174.61, 0, 98.00, 0, 146.83, 0,
+                        110.00, 0, 164.81, 0, 87.31, 0, 130.81, 0,
+                        98.00, 0, 146.83, 0, 65.41, 0, 130.81, 0
                     ]
                 }
             };
@@ -6098,13 +6912,22 @@
             /* ======================================================================
                3. CONSTANTS, STATE & SEED DATA (WITH ALIVE/DEAD PLANT TRACKING)
                ====================================================================== */
-            const USERS = ['Ken', 'Telle', 'Tala', 'Xy', 'Kyobs'];
+            const USERS = ['Ken', 'Telle', 'Tala', 'Xy', 'Kyobs', 'JP'];
             const USER_META = {
-                Ken:   { initial: 'K', bg: '#7c3aed', motif: 'purple',    species: 'monstera', short: 'KEN' },
-                Telle: { initial: 'T', bg: '#2563eb', motif: 'cobalt',    species: 'bonsai',   short: 'TELLE' },
-                Tala:  { initial: 'T', bg: '#15803d', motif: 'emerald',   species: 'fern',     short: 'TALA' },
-                Xy:    { initial: 'X', bg: '#ea580c', motif: 'tangerine', species: 'sunflower',short: 'XY' },
-                Kyobs: { initial: 'K', bg: '#db2777', motif: 'rose',      species: 'orchid',   short: 'KYOBS' }
+                Ken:   { initial: 'K', bg: '#7c3aed', motif: 'purple',  species: 'monstera',  short: 'KEN' },
+                Telle: { initial: 'T', bg: '#15803d', motif: 'emerald', species: 'bonsai',    short: 'TELLE' },
+                Tala:  { initial: 'T', bg: '#db2777', motif: 'rose',    species: 'fern',      short: 'TALA' },
+                Xy:    { initial: 'X', bg: '#b89b6a', motif: 'beige',   species: 'sunflower', short: 'XY' },
+                Kyobs: { initial: 'K', bg: '#64748b', motif: 'grey',    species: 'orchid',    short: 'KYOBS' },
+                JP:    { initial: 'J', bg: '#2563eb', motif: 'cobalt',  species: 'cactus',    short: 'JP' }
+            };
+            const USER_PASSWORDS = {
+                Ken:   'jai',
+                Tala:  '101699',
+                Telle: 'kimiavo',
+                Kyobs: 'haniah',
+                Xy:    'matchaholic',
+                JP:    '123456'
             };
             const STORAGE_KEY = 'studysync_live_v10';
             const LAST_EVENT_KEY = 'studysync_last_event_v9';
@@ -6154,6 +6977,8 @@
                     focusMinutes: 25,
                     restMinutes: 5,
                     harvested: [],
+                    pageName: '',
+                    workspaceName: '',
                     studyStatus: '📚 Studying quietly',
                     newsfeedPosts: [],
                     photoArchive: [],
@@ -6215,6 +7040,7 @@
                 currentUser: null,
                 viewedUser: 'Ken',
                 activePage: 'workspace',
+                nightMode: false,
                 newsfeedOpen: false,
                 feedFocusMode: false,
                 feedDraftText: '',
@@ -6295,6 +7121,8 @@
                 emerald:   { id: 'emerald',   name: 'Forest Mint',    bgPage: '#dcfce7', bgGrad: 'radial-gradient(circle at 12% 10%, #bbf7d0 0%, transparent 48%), radial-gradient(circle at 88% 85%, #a7f3d0 0%, transparent 45%), linear-gradient(145deg, #dcfce7 0%, #f0fdf4 52%, #d1fae5 100%)', subtle: '#ecfdf5', strip: '#d1fae5', tinted: '#dcfce7', primary: '#15803d', hover: '#166534', bright: '#22c55e', soft: '#dcfce7', tintRgba: 'rgba(21, 128, 61, 0.14)' },
                 tangerine: { id: 'tangerine', name: 'Sunset Orange',  bgPage: '#ffedd5', bgGrad: 'radial-gradient(circle at 12% 10%, #fed7aa 0%, transparent 48%), radial-gradient(circle at 88% 85%, #fde68a 0%, transparent 45%), linear-gradient(145deg, #ffedd5 0%, #fff7ed 52%, #fef3c7 100%)', subtle: '#fff7ed', strip: '#ffedd5', tinted: '#fed7aa', primary: '#c2410c', hover: '#9a3412', bright: '#ea580c', soft: '#ffedd5', tintRgba: 'rgba(194, 65, 12, 0.14)' },
                 rose:      { id: 'rose',      name: 'Berry Rose',     bgPage: '#fce7f3', bgGrad: 'radial-gradient(circle at 12% 10%, #fbcfe8 0%, transparent 48%), radial-gradient(circle at 88% 85%, #fecdd3 0%, transparent 45%), linear-gradient(145deg, #fce7f3 0%, #fdf2f8 52%, #ffe4e6 100%)', subtle: '#fdf2f8', strip: '#fce7f3', tinted: '#fbcfe8', primary: '#be185d', hover: '#9d174d', bright: '#db2777', soft: '#fce7f3', tintRgba: 'rgba(190, 24, 93, 0.14)' },
+                beige:     { id: 'beige',     name: 'Warm Beige',     bgPage: '#f5efe6', bgGrad: 'radial-gradient(circle at 12% 10%, #efe2cc 0%, transparent 48%), radial-gradient(circle at 88% 85%, #f3e8d6 0%, transparent 45%), linear-gradient(145deg, #f5efe6 0%, #fcf9f4 52%, #ede1cf 100%)', subtle: '#faf6ef', strip: '#f2e8d7', tinted: '#efe2cc', primary: '#9f7e4d', hover: '#82653b', bright: '#b89b6a', soft: '#f5ebd8', tintRgba: 'rgba(159, 126, 77, 0.14)' },
+                grey:      { id: 'grey',      name: 'Slate Grey',     bgPage: '#eef2f6', bgGrad: 'radial-gradient(circle at 12% 10%, #cbd5e1 0%, transparent 48%), radial-gradient(circle at 88% 85%, #e2e8f0 0%, transparent 45%), linear-gradient(145deg, #e2e8f0 0%, #f8fafc 52%, #cbd5e1 100%)', subtle: '#f1f5f9', strip: '#e2e8f0', tinted: '#e2e8f0', primary: '#475569', hover: '#334155', bright: '#64748b', soft: '#e2e8f0', tintRgba: 'rgba(71, 85, 105, 0.14)' },
                 midnight:  { id: 'midnight',  name: 'Neo Monochrome', bgPage: '#e4e4e7', bgGrad: 'radial-gradient(circle at 12% 10%, #d4d4d8 0%, transparent 48%), radial-gradient(circle at 88% 85%, #cbd5e1 0%, transparent 45%), linear-gradient(145deg, #e4e4e7 0%, #f4f4f5 52%, #e2e8f0 100%)', subtle: '#f4f4f5', strip: '#e4e4e7', tinted: '#e4e4e7', primary: '#18181b', hover: '#09090b', bright: '#3f3f46', soft: '#e4e4e7', tintRgba: 'rgba(24, 24, 27, 0.14)' }
             };
             let pendingAvatarDraft = null;
@@ -6308,18 +7136,93 @@
 
             let pendingCustomThemeColor = null;
 
+            function getUserPageName(userKey) {
+                const u = (sharedData.users && sharedData.users[userKey]) || {};
+                const custom = String(u.pageName || '').trim();
+                return custom || `${userKey}'s Page`;
+            }
+
+            function getUserWorkspaceTitle(userKey) {
+                const u = (sharedData.users && sharedData.users[userKey]) || {};
+                const custom = String(u.workspaceName || '').trim();
+                return custom || `${userKey}'s Workspace`;
+            }
+
+            function updateNightModeUI() {
+                document.body.classList.toggle('night-mode', Boolean(uiState.nightMode));
+                const iconEl = document.getElementById('headerNightModeIcon');
+                const lblEl = document.getElementById('headerNightModeLabel');
+                if (iconEl) iconEl.textContent = uiState.nightMode ? '☀️' : '🌙';
+                if (lblEl) lblEl.textContent = uiState.nightMode ? 'Day' : 'Night';
+                const loginIconEl = document.getElementById('loginNightModeIcon');
+                const loginLblEl = document.getElementById('loginNightModeLabel');
+                if (loginIconEl) loginIconEl.textContent = uiState.nightMode ? '☀️' : '🌙';
+                if (loginLblEl) loginLblEl.textContent = uiState.nightMode ? 'Day' : 'Night';
+                const modalBtn = document.getElementById('modalNightModeBtn');
+                if (modalBtn) modalBtn.textContent = uiState.nightMode ? '☀️ Night Mode: ON' : '🌙 Night Mode: OFF';
+            }
+
+            function toggleNightMode() {
+                uiState.nightMode = !uiState.nightMode;
+                try { window.localStorage.setItem('studysync_night_mode', uiState.nightMode ? '1' : '0'); } catch (_) {}
+                updateNightModeUI();
+                applyActiveThemeMotif(uiState.viewedUser || uiState.currentUser || pendingLogin || 'Ken');
+            }
+
             function applyCustomAccentVars(hex) {
                 const root = document.body.style;
+                const isNight = Boolean(uiState.nightMode);
                 root.setProperty('--accent-primary', hex);
                 root.setProperty('--accent-hover', hex);
                 root.setProperty('--accent-bright', hex);
-                root.setProperty('--bg-page', `${hex}1f`);
-                root.setProperty('--bg-gradient', `radial-gradient(circle at 12% 10%, ${hex}36 0%, transparent 48%), radial-gradient(circle at 88% 85%, ${hex}24 0%, transparent 45%), linear-gradient(145deg, ${hex}22 0%, #f8fafc 52%, ${hex}1a 100%)`);
-                root.setProperty('--panel-subtle', `${hex}14`);
-                root.setProperty('--header-strip', `${hex}22`);
-                root.setProperty('--surface-tinted-card', `${hex}24`);
-                root.setProperty('--accent-soft', `${hex}20`);
-                root.setProperty('--clay-tint', `${hex}24`);
+                if (isNight) {
+                    root.setProperty('--bg-page', '#090c14');
+                    root.setProperty('--bg-gradient', `radial-gradient(circle at 14% 12%, ${hex}66 0%, transparent 52%), radial-gradient(circle at 86% 84%, ${hex}44 0%, transparent 50%), linear-gradient(145deg, color-mix(in srgb, ${hex} 28%, #070a12) 0%, #0b101d 55%, color-mix(in srgb, ${hex} 20%, #070a12) 100%)`);
+                    root.setProperty('--night-glass-panel', `color-mix(in srgb, ${hex} 20%, rgba(12, 16, 28, 0.80))`);
+                    root.setProperty('--night-glass-card', `color-mix(in srgb, ${hex} 26%, rgba(12, 16, 28, 0.78))`);
+                    root.setProperty('--night-glass-header', `color-mix(in srgb, ${hex} 32%, rgba(15, 22, 36, 0.78))`);
+                    root.setProperty('--panel-subtle', `color-mix(in srgb, ${hex} 18%, rgba(18, 24, 38, 0.78))`);
+                    root.setProperty('--header-strip', `${hex}38`);
+                    root.setProperty('--surface-tinted-card', `${hex}28`);
+                    root.setProperty('--accent-soft', `${hex}36`);
+                    root.setProperty('--clay-tint', `${hex}36`);
+                } else {
+                    root.setProperty('--bg-page', `${hex}2e`);
+                    root.setProperty('--bg-gradient', `radial-gradient(circle at 12% 10%, ${hex}55 0%, transparent 50%), radial-gradient(circle at 88% 85%, ${hex}3d 0%, transparent 48%), linear-gradient(145deg, ${hex}38 0%, #ffffff 55%, ${hex}2a 100%)`);
+                    root.setProperty('--panel-subtle', `${hex}22`);
+                    root.setProperty('--header-strip', `${hex}33`);
+                    root.setProperty('--surface-tinted-card', `${hex}2c`);
+                    root.setProperty('--accent-soft', `${hex}28`);
+                    root.setProperty('--clay-tint', `${hex}2e`);
+                }
+            }
+
+            function applyMotifVars(m) {
+                const root = document.body.style;
+                const isNight = Boolean(uiState.nightMode);
+                root.setProperty('--accent-primary', m.primary);
+                root.setProperty('--accent-hover', m.hover);
+                root.setProperty('--accent-bright', m.bright);
+                if (isNight) {
+                    root.setProperty('--bg-page', '#090c14');
+                    root.setProperty('--bg-gradient', `radial-gradient(circle at 14% 12%, ${m.primary}66 0%, transparent 52%), radial-gradient(circle at 86% 84%, ${m.bright}44 0%, transparent 50%), linear-gradient(145deg, color-mix(in srgb, ${m.primary} 28%, #070a12) 0%, #0b101d 55%, color-mix(in srgb, ${m.bright} 18%, #070a12) 100%)`);
+                    root.setProperty('--night-glass-panel', `color-mix(in srgb, ${m.primary} 20%, rgba(12, 16, 28, 0.80))`);
+                    root.setProperty('--night-glass-card', `color-mix(in srgb, ${m.primary} 26%, rgba(12, 16, 28, 0.78))`);
+                    root.setProperty('--night-glass-header', `color-mix(in srgb, ${m.primary} 32%, rgba(15, 22, 36, 0.78))`);
+                    root.setProperty('--panel-subtle', `color-mix(in srgb, ${m.primary} 18%, rgba(18, 24, 38, 0.78))`);
+                    root.setProperty('--header-strip', `${m.primary}38`);
+                    root.setProperty('--surface-tinted-card', `${m.primary}28`);
+                    root.setProperty('--accent-soft', `${m.primary}38`);
+                    root.setProperty('--clay-tint', `${m.primary}36`);
+                } else {
+                    root.setProperty('--bg-page', m.bgPage);
+                    root.setProperty('--bg-gradient', m.bgGrad);
+                    root.setProperty('--panel-subtle', m.subtle);
+                    root.setProperty('--header-strip', m.strip);
+                    root.setProperty('--surface-tinted-card', m.tinted);
+                    root.setProperty('--accent-soft', m.soft);
+                    root.setProperty('--clay-tint', m.tintRgba);
+                }
             }
 
             function applyActiveThemeMotif(userKey) {
@@ -6330,17 +7233,7 @@
                 }
                 const motifId = getUserThemeMotif(userKey || 'Ken');
                 const m = THEME_MOTIFS[motifId] || THEME_MOTIFS.purple;
-                const root = document.body.style;
-                root.setProperty('--bg-page', m.bgPage);
-                root.setProperty('--bg-gradient', m.bgGrad);
-                root.setProperty('--panel-subtle', m.subtle);
-                root.setProperty('--header-strip', m.strip);
-                root.setProperty('--surface-tinted-card', m.tinted);
-                root.setProperty('--accent-primary', m.primary);
-                root.setProperty('--accent-hover', m.hover);
-                root.setProperty('--accent-bright', m.bright);
-                root.setProperty('--accent-soft', m.soft);
-                root.setProperty('--clay-tint', m.tintRgba);
+                applyMotifVars(m);
             }
 
             function getUserAvatarConfig(userKey) {
@@ -6384,6 +7277,48 @@
                 });
             }
 
+            function openWorkspaceNameModal() {
+                const u = uiState.currentUser;
+                if (!u) return;
+                const inp = document.getElementById('workspaceNameInput');
+                if (inp) {
+                    inp.value = (sharedData.users[u] && sharedData.users[u].workspaceName) || '';
+                    inp.placeholder = `${u}'s Workspace`;
+                }
+                const modal = document.getElementById('workspaceNameModal');
+                if (modal) modal.style.display = 'flex';
+                if (inp) setTimeout(() => { inp.focus(); inp.select(); }, 40);
+            }
+
+            function closeWorkspaceNameModal() {
+                const modal = document.getElementById('workspaceNameModal');
+                if (modal) modal.style.display = 'none';
+            }
+
+            async function saveWorkspaceName() {
+                const u = uiState.currentUser;
+                if (!u) return;
+                const inp = document.getElementById('workspaceNameInput');
+                const newName = inp ? inp.value.trim().slice(0, 40) : '';
+                if (!sharedData.users[u]) return;
+                sharedData.users[u].workspaceName = newName;
+                closeWorkspaceNameModal();
+                renderAll();
+                await syncUserFieldsCloud(u, { workspaceName: newName });
+                dispatchLiveToast({
+                    title: 'Workspace Renamed',
+                    message: newName ? `Workspace name set to "${newName}".` : `Workspace name reset to ${u}'s Workspace.`,
+                    sender: u,
+                    variant: 'verify'
+                });
+            }
+
+            async function resetWorkspaceName() {
+                const inp = document.getElementById('workspaceNameInput');
+                if (inp) inp.value = '';
+                await saveWorkspaceName();
+            }
+
             function openAvatarModal() {
                 const u = uiState.currentUser;
                 if (!u) return;
@@ -6392,6 +7327,12 @@
                 pendingCustomThemeColor = (sharedData.users[u] && sharedData.users[u].customThemeColor) || null;
                 const cInp = document.getElementById('customThemeColorInput');
                 if (cInp) cInp.value = pendingCustomThemeColor || (THEME_MOTIFS[pendingThemeDraft] ? THEME_MOTIFS[pendingThemeDraft].primary : '#6b21a8');
+                const pInp = document.getElementById('customPageNameInput');
+                if (pInp) {
+                    pInp.value = (sharedData.users[u] && sharedData.users[u].pageName) || '';
+                    pInp.placeholder = `${u}'s Workspace`;
+                }
+                updateNightModeUI();
                 document.getElementById('avatarModalName').textContent = `${u}'s Profile & Theme`;
                 renderAvatarModalPreview();
                 document.getElementById('avatarCustomizeModal').style.display = 'flex';
@@ -6441,15 +7382,8 @@
                 const m = THEME_MOTIFS[id];
                 const cInp = document.getElementById('customThemeColorInput');
                 if (cInp) cInp.value = m.primary;
-                const root = document.body.style;
-                root.setProperty('--bg-page', m.bgPage);
-                root.setProperty('--panel-subtle', m.subtle);
-                root.setProperty('--header-strip', m.strip);
-                root.setProperty('--surface-tinted-card', m.tinted);
-                root.setProperty('--accent-primary', m.primary);
-                root.setProperty('--accent-hover', m.hover);
-                root.setProperty('--accent-bright', m.bright);
-                root.setProperty('--accent-soft', m.soft);
+                applyMotifVars(m);
+                renderSidebarAcademicBg(uiState.currentUser || 'Ken', id);
                 renderAvatarModalPreview();
             }
 
@@ -6503,17 +7437,21 @@
             async function saveCustomizedAvatar() {
                 const u = uiState.currentUser;
                 if (!u || !pendingAvatarDraft) return;
+                const pInp = document.getElementById('customPageNameInput');
+                const newPageName = pInp ? pInp.value.trim().slice(0, 32) : (sharedData.users[u].pageName || '');
                 sharedData.users[u].avatar = { ...pendingAvatarDraft };
                 sharedData.users[u].themeMotif = pendingThemeDraft || getUserThemeMotif(u);
                 sharedData.users[u].customThemeColor = pendingCustomThemeColor || null;
+                sharedData.users[u].pageName = newPageName;
                 closeAvatarModal();
                 renderAll();
                 await syncUserFieldsCloud(u, {
                     avatar: sharedData.users[u].avatar,
                     themeMotif: sharedData.users[u].themeMotif,
-                    customThemeColor: sharedData.users[u].customThemeColor
+                    customThemeColor: sharedData.users[u].customThemeColor,
+                    pageName: sharedData.users[u].pageName
                 });
-                dispatchLiveToast({ title: 'Profile & Theme Updated', message: `${u}'s avatar and theme motif saved.`, sender: u, variant: 'verify' });
+                dispatchLiveToast({ title: 'Profile & Theme Updated', message: `${u}'s page name, avatar, and theme saved.`, sender: u, variant: 'verify' });
             }
 
             function renderPresenceBadges() {
@@ -6632,7 +7570,7 @@
 
                 playNotificationChime(variant);
                 if (isIncoming && document.hidden && 'Notification' in window && Notification.permission === 'granted') {
-                    try { new Notification(`StudySync • ${title}`, { body: message }); } catch (_) {}
+                    try { new Notification(`GirlsTrack™ • ${title}`, { body: message }); } catch (_) {}
                 }
 
                 const card = document.createElement('div');
@@ -7008,7 +7946,7 @@
                 a.click();
                 a.remove();
                 URL.revokeObjectURL(url);
-                dispatchLiveToast({ title: 'Exported JSON', message: 'StudySync backup downloaded.', variant: 'verify' });
+                dispatchLiveToast({ title: 'Exported JSON', message: 'GirlsTrack™ backup downloaded.', variant: 'verify' });
             }
 
             async function importStateJSON(evt) {
@@ -7018,7 +7956,7 @@
                     const text = await file.text();
                     const parsed = JSON.parse(text);
                     if (!parsed || !parsed.users || !parsed.users.Ken) {
-                        throw new Error('Invalid StudySync JSON');
+                        throw new Error('Invalid GirlsTrack™ JSON');
                     }
                     sharedData = parsed;
                     if (!Array.isArray(sharedData.chat)) sharedData.chat = [];
@@ -7035,7 +7973,7 @@
                     closeBackendModal();
                     dispatchLiveToast({ title: 'Imported JSON', message: 'Workspace state restored from file.', variant: 'verify' });
                 } catch (_) {
-                    dispatchLiveToast({ title: 'Import Failed', message: 'Invalid StudySync JSON backup file.', variant: 'status' });
+                    dispatchLiveToast({ title: 'Import Failed', message: 'Invalid GirlsTrack™ JSON backup file.', variant: 'status' });
                 } finally {
                     evt.target.value = '';
                 }
@@ -7506,7 +8444,7 @@
                     const card = document.getElementById(`loginCard-${u}`);
                     const badge = document.getElementById(`selectedBadge-${u}`);
                     if (!card || !badge) return;
-                    card.classList.remove('selected', 'unselected', 'selected-ken', 'selected-telle', 'selected-tala', 'selected-xy', 'selected-kyobs');
+                    card.classList.remove('selected', 'unselected', 'selected-ken', 'selected-telle', 'selected-tala', 'selected-xy', 'selected-kyobs', 'selected-jp');
                     if (u === userKey) {
                         card.classList.add('selected', `selected-${u.toLowerCase()}`);
                         badge.classList.remove('hidden');
@@ -7519,10 +8457,48 @@
                 document.getElementById('loginVerifyCard').classList.remove('hidden');
                 document.getElementById('loginVerifyTitle').textContent = `Enter Workspace as ${userKey}`;
                 document.getElementById('loginConfirmBtn').textContent = `Enter Workspace as ${userKey}`;
+
+                const passInp = document.getElementById('loginPasswordInput');
+                const passErr = document.getElementById('loginPasswordError');
+                const forgotMsg = document.getElementById('loginForgotMsg');
+                if (passInp) {
+                    passInp.value = '';
+                    passInp.type = 'password';
+                    setTimeout(() => passInp.focus(), 40);
+                }
+                if (passErr) { passErr.textContent = ''; passErr.classList.add('hidden'); }
+                if (forgotMsg) forgotMsg.classList.add('hidden');
+            }
+
+            function toggleLoginPasswordVisibility() {
+                const passInp = document.getElementById('loginPasswordInput');
+                if (!passInp) return;
+                passInp.type = passInp.type === 'password' ? 'text' : 'password';
+            }
+
+            function showForgotPasswordHint() {
+                const forgotMsg = document.getElementById('loginForgotMsg');
+                if (forgotMsg) {
+                    forgotMsg.textContent = 'Kalimtan ang password? Call 8700-Jollibee Delivery (Chat Ken)';
+                    forgotMsg.classList.remove('hidden');
+                }
             }
 
             async function confirmLogin() {
                 if (!pendingLogin) return;
+                const passInp = document.getElementById('loginPasswordInput');
+                const passErr = document.getElementById('loginPasswordError');
+                const entered = passInp ? passInp.value : '';
+                const expected = USER_PASSWORDS[pendingLogin];
+                if (expected && entered !== expected) {
+                    if (passErr) {
+                        passErr.textContent = 'Incorrect password. Please try again.';
+                        passErr.classList.remove('hidden');
+                    }
+                    if (passInp) passInp.focus();
+                    return;
+                }
+                if (passErr) { passErr.textContent = ''; passErr.classList.add('hidden'); }
                 stopLoginMusic();
                 uiState.currentUser = pendingLogin;
                 uiState.viewedUser = pendingLogin;
@@ -7567,7 +8543,7 @@
                 uiState.currentUser = null;
                 pendingLogin = null;
                 USERS.forEach(u => {
-                    document.getElementById(`loginCard-${u}`).classList.remove('selected', 'selected-ken', 'selected-telle', 'selected-tala', 'selected-xy', 'selected-kyobs', 'unselected');
+                    document.getElementById(`loginCard-${u}`).classList.remove('selected', 'selected-ken', 'selected-telle', 'selected-tala', 'selected-xy', 'selected-kyobs', 'selected-jp', 'unselected');
                     document.getElementById(`selectedBadge-${u}`).classList.add('hidden');
                 });
                 document.getElementById('loginVerifyCard').classList.add('hidden');
@@ -7660,6 +8636,11 @@
                 renderAlerts();
             }
 
+            function toggleBuddyChatExpand() {
+                const drawer = document.getElementById('buddyChatDrawer');
+                if (drawer) drawer.classList.toggle('is-expanded');
+            }
+
             function closeBuddyChatDrawer() {
                 const drawer = document.getElementById('buddyChatDrawer');
                 const backdrop = document.getElementById('chatDrawerBackdrop');
@@ -7683,10 +8664,9 @@
             }
 
             function openCalendarFromPastDay() {
-                uiState.activePage = 'workspace';
                 uiState.selectedDate = getTodayISO();
-                uiState.workspaceTab = 'calendar';
-                renderAll();
+                uiState.workspaceTab = 'overview';
+                switchPrimarySection('calendar');
             }
 
             function togglePastDayViewMode(enabled) {
@@ -8173,7 +9153,7 @@
 
                 applyActiveThemeMotif(uiState.viewedUser || uiState.currentUser);
                 renderSidebarAcademicBg(uiState.viewedUser || uiState.currentUser);
-                document.getElementById('sidebarProfileName').textContent = `${uiState.currentUser}'s Page`;
+                document.getElementById('sidebarProfileName').textContent = getUserPageName(uiState.currentUser);
                 const heroCard = document.getElementById('sidebarProfileHeroCard');
                 if (heroCard) {
                     heroCard.classList.toggle('active', uiState.activePage !== 'tally' && owner === uiState.currentUser);
@@ -8197,7 +9177,7 @@
                             ${renderAvatarCircleHTML(owner, `sidebar-avatar avatar-${owner.toLowerCase()}`)}
                             <span style="min-width:0; flex:1; display:flex; flex-direction:column; gap:2px;">
                                 <span style="display:flex; align-items:center; justify-content:space-between; gap:6px;">
-                                    <span style="white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">${owner}'s Page</span>
+                                    <span style="white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">${esc(getUserPageName(owner))}</span>
                                     <span style="display:flex; align-items:center; gap:5px; flex-shrink:0;">
                                         <span id="buddiesTriggerPomoPulse" class="sidebar-pomo-pulse ${getBuddyActivePomodoro(owner) ? '' : 'hidden'}" title="Currently in Pomodoro"><span class="sidebar-pomo-red-dot"></span></span>
                                         <span class="sidebar-role-pill">View Mode</span>
@@ -8239,7 +9219,7 @@
                                 <div id="sidebarMiniAvatar-${b}" class="sidebar-avatar avatar-${b.toLowerCase()}">${meta.initial}</div>
                                 <div class="sidebar-buddy-info">
                                     <div class="sidebar-buddy-title-row">
-                                        <span class="sidebar-buddy-name">${b}'s Page</span>
+                                        <span class="sidebar-buddy-name">${esc(getUserPageName(b))}</span>
                                         <div style="display:flex; align-items:center; gap:5px;">
                                             <span id="sidebarPomoPulse-${b}" class="sidebar-pomo-pulse ${ap ? '' : 'hidden'}" title="${ap && ap.phase === 'rest' ? 'Pomodoro Rest Break' : 'Currently in Pomodoro'}"><span class="sidebar-pomo-red-dot"></span></span>
                                             <span id="sidebarRole-${b}" class="sidebar-role-pill">${roleTxt}</span>
@@ -8360,7 +9340,7 @@
                     const [ty, tm] = todayISO.split('-').map(Number);
                     const eomShort = formatShortDate(getMonthLastDayISO(ty, tm - 1));
                     if (roleEl) roleEl.textContent = eomUnlocked ? 'Compare' : '🔒 EOM';
-                    if (subEl) subEl.textContent = eomUnlocked ? '5-Buddy Progress' : `Unlocks ${eomShort}`;
+                    if (subEl) subEl.textContent = eomUnlocked ? '6-Buddy Progress' : `Unlocks ${eomShort}`;
                 }
                 if (yearTallyBtn) {
                     yearTallyBtn.classList.toggle('hidden', !eoyUnlocked);
@@ -8381,7 +9361,7 @@
                     yearTallyPage.classList.add('hidden');
                     if (calPage) calPage.classList.remove('hidden');
                     const calTitleEl = document.getElementById('standaloneCalTitle');
-                    if (calTitleEl) calTitleEl.textContent = `${owner}'s Calendar, Daily Tally & Photo Archive`;
+                    if (calTitleEl) calTitleEl.textContent = `${getUserPageName(owner)} — Calendar, Daily Tally & Photo Archive`;
                     renderCalendarAndTallyInto('standaloneCalendarMount');
                     return;
                 }
@@ -8420,9 +9400,11 @@
                 normal.classList.remove('hidden');
 
                 document.getElementById('workspaceHeading').textContent = isOwner
-                    ? (isPastDay ? `${owner}'s Past Day Review` : `${owner}'s Workspace`)
-                    : `${owner}'s Verification & Calendar`;
+                    ? (isPastDay ? `${getUserPageName(owner)} · Past Day Review` : getUserWorkspaceTitle(owner))
+                    : `${getUserPageName(owner)} · Verification`;
                 document.getElementById('activeDateBanner').textContent = fmtDateLong(uiState.selectedDate);
+                const editWsBtn = document.getElementById('editWorkspaceNameBtn');
+                if (editWsBtn) editWsBtn.classList.toggle('hidden', !isOwner || isPastDay);
                 document.getElementById('headerViewModeBadge').classList.toggle('hidden', isOwner);
                 document.getElementById('headerSkipDayBtn').classList.toggle('hidden', !isOwner);
 
@@ -8468,10 +9450,17 @@
                             : `🏁 ${prevTally.monthName} Final Tally Ready: ${prevTally.completed} Completed • ${prevTally.incomplete} Incomplete (${prevTally.rate}%).`;
                     }
 
-                    ['overview', 'calendar', 'pomodoro'].forEach(t => {
-                        document.getElementById(`viewTabBtn-${t}`).classList.toggle('active', uiState.workspaceTab === t);
-                        document.getElementById(`viewTab-${t}`).classList.toggle('hidden', uiState.workspaceTab !== t);
+                    if (uiState.workspaceTab !== 'overview' && uiState.workspaceTab !== 'pomodoro') {
+                        uiState.workspaceTab = 'overview';
+                    }
+                    ['overview', 'pomodoro'].forEach(t => {
+                        const btn = document.getElementById(`viewTabBtn-${t}`);
+                        const pane = document.getElementById(`viewTab-${t}`);
+                        if (btn) btn.classList.toggle('active', uiState.workspaceTab === t);
+                        if (pane) pane.classList.toggle('hidden', uiState.workspaceTab !== t);
                     });
+                    const oldCalPane = document.getElementById('viewTab-calendar');
+                    if (oldCalPane) oldCalPane.classList.add('hidden');
 
                     renderTaskListInto('ownTaskListContainer');
                     renderTimetable();
@@ -9342,7 +10331,7 @@
                     <section class="brutal-panel card-box">
                         <div class="section-header">
                             <div>
-                                <h2 class="section-title">📊 Monthly Tally — 5-Buddy Squad</h2>
+                                <h2 class="section-title">📊 Monthly Tally — 6-Buddy Squad</h2>
                                 <div class="mono" style="font-size:0.74rem; font-weight:700; margin-top:3px;">${esc(firstT.monthName)} • ${esc(firstT.statusBadge)}</div>
                             </div>
                             <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
@@ -9359,7 +10348,7 @@
                     <section class="brutal-panel card-box">
                         <div class="section-header">
                             <h3 class="section-title">📈 Graphical Progress Comparison</h3>
-                            <span class="meta-tag mono">Ken • Telle • Tala • Xy • Kyobs</span>
+                            <span class="meta-tag mono">Ken • Telle • Tala • Xy • Kyobs • JP</span>
                         </div>
                         <div class="tally-chart-group">
                             ${renderMultiBar('Completion Rate', t => t.rate, t => `${t.rate}%`, 100)}
@@ -9612,7 +10601,7 @@
                     <section class="brutal-panel card-box">
                         <div class="section-header">
                             <div>
-                                <h2 class="section-title">🏆 Year-End Summary — 5-Buddy Squad</h2>
+                                <h2 class="section-title">🏆 Year-End Summary — 6-Buddy Squad</h2>
                                 <div class="mono" style="font-size:0.74rem; font-weight:700; margin-top:3px;">🏆 VIEWING YEAR: ${y} • 🏁 ANNUAL ACCOUNTABILITY WRAP-UP</div>
                             </div>
                             <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
@@ -11495,7 +12484,7 @@
                 const streakLabel = streakInfo.status === 'active'
                     ? `🔥 Streak: ${streakInfo.count}d`
                     : (streakInfo.status === 'ended' ? `💔 Streak Ended (${formatShortDate(streakInfo.endedDateISO)})` : '0d Streak');
-                appendChat('Today’s StudySync Progress:', `${streakLabel} • Today: ${done}/${d.tasks.length} Verified`, 'progress', 'Progress Shared');
+                appendChat('Today’s GirlsTrack™ Progress:', `${streakLabel} • Today: ${done}/${d.tasks.length} Verified`, 'progress', 'Progress Shared');
             }
 
             function shareMonthlyTallyToChat() {
@@ -12147,9 +13136,10 @@
                ====================================================================== */
             Object.assign(window, {
                 switchPrimarySection, openPhotoLightbox, closePhotoLightbox, deleteCurrentLightboxPhoto, updateMyStudyStatus, toggleFeedFocusMode, setFeedDraftText, setFeedFilterTag, selectComposerTag, handleFeedPhotoUpload, clearFeedDraftPhoto, publishNewsfeedPost, deleteNewsfeedPost, deleteArchivedPhoto, toggleFeedReaction, toggleFeedEmojiPicker, notifyFeedCommentTyping, submitFeedComment,
-                selectLoginProfile, confirmLogin, logoutUser, openMyOwnPageFromHero, switchViewedUser, toggleBuddiesDropdown,
+                selectLoginProfile, confirmLogin, toggleLoginPasswordVisibility, showForgotPasswordHint, logoutUser, openMyOwnPageFromHero, switchViewedUser, toggleBuddiesDropdown,
                 toggleSidebarDrawer, openSidebarDrawer, closeSidebarDrawer,
-                openAvatarModal, closeAvatarModal, selectAvatarIcon, selectAvatarColor, selectThemeMotif, selectCustomThemeColor,
+                openWorkspaceNameModal, closeWorkspaceNameModal, saveWorkspaceName, resetWorkspaceName,
+                openAvatarModal, closeAvatarModal, selectAvatarIcon, selectAvatarColor, selectThemeMotif, selectCustomThemeColor, toggleNightMode,
                 handleAvatarPhotoUpload, saveCustomizedAvatar,
                 toggleBuddyChatDrawer, openBuddyChatDrawer, closeBuddyChatDrawer,
                 switchWorkspaceViewTab, openBuddyChatFromAlert, openCalendarFromPastDay, togglePastDayViewMode,
@@ -12251,10 +13241,11 @@
                 }
             }, 30000);
 
-            function renderSidebarAcademicBg(userKey) {
+            function renderSidebarAcademicBg(userKey, motifOverride = null) {
                 const bg = document.getElementById('sidebarAcademicBg');
                 if (!bg) return;
-                const isJai = (userKey === 'Telle' || userKey === 'Xy');
+                const activeMotif = motifOverride || getUserThemeMotif(userKey || 'Ken');
+                const isJai = (activeMotif === 'cobalt' || activeMotif === 'emerald' || activeMotif === 'grey');
 
                 const kenIcons = [
                     // Graduation Cap
@@ -12325,6 +13316,13 @@
             }
 
             window.addEventListener('DOMContentLoaded', () => {
+                try {
+                    if (window.localStorage.getItem('studysync_night_mode') === '1') {
+                        uiState.nightMode = true;
+                        updateNightModeUI();
+                        applyActiveThemeMotif('Ken');
+                    }
+                } catch (_) {}
                 const hSel = document.getElementById('actHour');
                 const ehSel = document.getElementById('editActHour');
                 for (let half = 0; half <= 47; half++) {
